@@ -1,0 +1,23 @@
+# Streamlit settings for OpsTrace AI
+
+[browser]
+# Do not send anonymous usage statistics to Streamlit.
+gatherUsageStats = false
+
+[server]
+# Run without the first-run email prompt and without opening a browser
+# automatically. Open http://localhost:8501 yourself.
+headless = true
+
+[theme]
+# Blue & Violet theme (docs/DESIGN.md section 9.1, "Visual standard").
+# Streamlit themes take solid colours only; gradients are added by ui.py.
+base = "dark"
+primaryColor = "#5B7CFF"              # electric blue: selected items, links, buttons
+backgroundColor = "#07080F"           # near-black navy page background
+secondaryBackgroundColor = "#141A33"  # input boxes and raised panels
+textColor = "#ECEEFA"                 # primary text
+borderColor = "#1E2547"               # subtle blue-tinted borders
+
+[theme.sidebar]
+backgroundColor = "#090B15"           # sidebar panel

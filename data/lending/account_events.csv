@@ -1,0 +1,993 @@
+﻿Event_ID,Loan_ID,Event Date,Event Type,Source,Interaction_ID,Routed to Specialist,Routed Date,Days to Route,Outcome
+EVT-000001,LN-E00323,2026-05-25,Dispute,Collections contact,INT-000010,Yes,2026-05-26,1,Recorded
+EVT-000002,LN-E02479,2026-05-25,Assistance request,Customer contact,INT-000050,Yes,2026-05-26,1,Enrolled
+EVT-000003,LN-E03488,2026-05-25,Assistance request,Customer contact,INT-000072,Yes,2026-05-26,1,Enrolled
+EVT-000004,LN-E03906,2026-05-25,Assistance request,Collections contact,INT-000083,Yes,2026-05-26,1,Enrolled
+EVT-000005,LN-E04964,2026-05-25,Assistance request,Collections contact,INT-000099,Yes,2026-05-25,0,Enrolled
+EVT-000006,LN-E00308,2026-05-26,Dispute,Customer contact,INT-000112,Yes,2026-05-27,1,Recorded
+EVT-000007,LN-E00568,2026-05-26,Bankruptcy notice,Mail notice,,Yes,2026-05-28,2,Recorded
+EVT-000008,LN-E04244,2026-05-26,Dispute,Collections contact,INT-000180,Yes,2026-05-27,1,Recorded
+EVT-000009,LN-E00116,2026-05-27,Dispute,Customer contact,INT-000203,Yes,2026-05-28,1,Recorded
+EVT-000010,LN-E00914,2026-05-27,Dispute,Customer contact,INT-000217,Yes,2026-05-29,2,Recorded
+EVT-000011,LN-E01089,2026-05-27,Assistance request,Collections contact,INT-000222,Yes,2026-05-29,2,Enrolled
+EVT-000012,LN-E01502,2026-05-27,Assistance request,Customer contact,INT-000227,Yes,2026-05-30,3,Enrolled
+EVT-000013,LN-E02181,2026-05-27,Debt-management company,Mail notice,,Yes,2026-05-28,1,Recorded
+EVT-000014,LN-E02660,2026-05-27,Assistance request,Collections contact,INT-000256,Yes,2026-05-29,2,Enrolled
+EVT-000015,LN-E03358,2026-05-27,Assistance request,Customer contact,INT-000267,Yes,2026-05-29,2,Not eligible
+EVT-000016,LN-E03395,2026-05-27,Assistance request,Collections contact,INT-000270,Yes,2026-05-28,1,Enrolled
+EVT-000017,LN-E03755,2026-05-27,Assistance request,Collections contact,INT-000277,Yes,2026-05-28,1,Not eligible
+EVT-000018,LN-E04340,2026-05-27,Dispute,Collections contact,INT-000286,Yes,2026-05-28,1,Recorded
+EVT-000019,LN-E04524,2026-05-27,Dispute,Customer contact,INT-000291,Yes,2026-05-27,0,Recorded
+EVT-000020,LN-E04747,2026-05-27,Dispute,Customer contact,INT-000296,Yes,2026-05-28,1,Recorded
+EVT-000021,LN-E05291,2026-05-27,Dispute,Customer contact,INT-000305,Yes,2026-05-28,1,Recorded
+EVT-000022,LN-E05306,2026-05-27,Dispute,Customer contact,INT-000306,Yes,2026-05-28,1,Recorded
+EVT-000023,LN-E02290,2026-05-28,Assistance request,Customer contact,INT-000352,Yes,2026-05-31,3,Enrolled
+EVT-000024,LN-E02832,2026-05-28,Dispute,Collections contact,INT-000362,Yes,2026-05-29,1,Recorded
+EVT-000025,LN-E03469,2026-05-28,Assistance request,Collections contact,INT-000371,Yes,2026-05-30,2,Not eligible
+EVT-000026,LN-E00146,2026-05-29,Dispute,Customer contact,INT-000404,Yes,2026-05-31,2,Recorded
+EVT-000027,LN-E01940,2026-05-29,Assistance request,Collections contact,INT-000449,Yes,2026-05-30,1,Enrolled
+EVT-000028,LN-E01981,2026-05-29,Bankruptcy notice,Mail notice,,Yes,2026-05-30,1,Recorded
+EVT-000029,LN-E02183,2026-05-29,Assistance request,Collections contact,INT-000452,Yes,2026-05-31,2,Not eligible
+EVT-000030,LN-E02227,2026-05-29,Assistance request,Collections contact,INT-000454,Yes,2026-05-31,2,Not eligible
+EVT-000031,LN-E04440,2026-05-29,Dispute,Collections contact,INT-000493,Yes,2026-05-30,1,Recorded
+EVT-000032,LN-E05313,2026-05-29,Dispute,Customer contact,INT-000512,Yes,2026-05-30,1,Recorded
+EVT-000033,LN-E01271,2026-05-30,Dispute,Customer contact,INT-000532,Yes,2026-05-31,1,Recorded
+EVT-000034,LN-E02290,2026-05-30,Debt-management company,Mail notice,,Yes,2026-05-31,1,Recorded
+EVT-000035,LN-E02540,2026-05-30,Debt-management company,Mail notice,,Yes,2026-05-31,1,Recorded
+EVT-000036,LN-E03350,2026-05-30,Dispute,Customer contact,INT-000565,Yes,2026-05-31,1,Recorded
+EVT-000037,LN-E04212,2026-05-30,Dispute,Customer contact,INT-000576,Yes,2026-05-31,1,Recorded
+EVT-000038,LN-E05352,2026-05-30,Assistance request,Customer contact,INT-000592,Yes,2026-05-30,0,Enrolled
+EVT-000039,LN-E01808,2026-05-31,Assistance request,Customer contact,INT-000624,Yes,2026-06-02,2,Enrolled
+EVT-000040,LN-E03350,2026-05-31,Dispute,Customer contact,INT-000656,Yes,2026-06-01,1,Recorded
+EVT-000041,LN-E03358,2026-05-31,Assistance request,Customer contact,INT-000657,Yes,2026-06-01,1,Enrolled
+EVT-000042,LN-E03832,2026-05-31,Dispute,Customer contact,INT-000664,Yes,2026-06-01,1,Recorded
+EVT-000043,LN-E04799,2026-05-31,Assistance request,Customer contact,INT-000677,Yes,2026-06-01,1,Enrolled
+EVT-000044,LN-E00938,2026-06-01,Dispute,Customer contact,INT-000718,Yes,2026-06-01,0,Recorded
+EVT-000045,LN-E02031,2026-06-01,Assistance request,Customer contact,INT-000742,Yes,2026-06-02,1,Not eligible
+EVT-000046,LN-E02580,2026-06-01,Debt-management company,Mail notice,,Yes,2026-06-04,3,Recorded
+EVT-000047,LN-E03965,2026-06-01,Assistance request,Collections contact,INT-000775,Yes,2026-06-03,2,Enrolled
+EVT-000048,LN-E00465,2026-06-02,Assistance request,Collections contact,INT-000807,Yes,2026-06-03,1,Enrolled
+EVT-000049,LN-E00892,2026-06-02,Dispute,Customer contact,INT-000814,Yes,2026-06-03,1,Recorded
+EVT-000050,LN-E01333,2026-06-02,Dispute,Collections contact,INT-000823,Yes,2026-06-03,1,Recorded
+EVT-000051,LN-E03312,2026-06-02,Assistance request,Collections contact,INT-000864,Yes,2026-06-04,2,Enrolled
+EVT-000052,LN-E04388,2026-06-02,Assistance request,Collections contact,INT-000889,Yes,2026-06-04,2,Enrolled
+EVT-000053,LN-E05082,2026-06-02,Assistance request,Customer contact,INT-000898,Yes,2026-06-04,2,Enrolled
+EVT-000054,LN-E00146,2026-06-03,Dispute,Customer contact,INT-000909,Yes,2026-06-05,2,Recorded
+EVT-000055,LN-E01763,2026-06-03,Assistance request,Collections contact,INT-000937,Yes,2026-06-04,1,Enrolled
+EVT-000056,LN-E03841,2026-06-03,Assistance request,Customer contact,INT-000985,Yes,2026-06-05,2,Enrolled
+EVT-000057,LN-E04047,2026-06-03,Dispute,Customer contact,INT-000993,Yes,2026-06-04,1,Recorded
+EVT-000058,LN-E04132,2026-06-03,Dispute,Collections contact,INT-000995,Yes,2026-06-05,2,Recorded
+EVT-000059,LN-E02597,2026-06-04,Assistance request,Customer contact,INT-001071,Yes,2026-06-05,1,Enrolled
+EVT-000060,LN-E02601,2026-06-04,Assistance request,Collections contact,INT-001072,Yes,2026-06-05,1,Enrolled
+EVT-000061,LN-E02939,2026-06-04,Dispute,Collections contact,INT-001076,Yes,2026-06-06,2,Recorded
+EVT-000062,LN-E03049,2026-06-04,Assistance request,Customer contact,INT-001078,Yes,2026-06-06,2,Enrolled
+EVT-000063,LN-E03700,2026-06-04,Assistance request,Collections contact,INT-001092,Yes,2026-06-05,1,Enrolled
+EVT-000064,LN-E04564,2026-06-04,Assistance request,Collections contact,INT-001110,Yes,2026-06-05,1,Not eligible
+EVT-000065,LN-E00751,2026-06-05,Dispute,Collections contact,INT-001139,Yes,2026-06-06,1,Recorded
+EVT-000066,LN-E01113,2026-06-05,Dispute,Collections contact,INT-001146,Yes,2026-06-06,1,Recorded
+EVT-000067,LN-E01473,2026-06-05,Assistance request,Collections contact,INT-001157,Yes,2026-06-07,2,Enrolled
+EVT-000068,LN-E02692,2026-06-05,Debt-management company,Mail notice,,Yes,2026-06-06,1,Recorded
+EVT-000069,LN-E02733,2026-06-05,Assistance request,Collections contact,INT-001176,Yes,2026-06-06,1,Enrolled
+EVT-000070,LN-E04472,2026-06-05,Assistance request,Customer contact,INT-001205,Yes,2026-06-07,2,Enrolled
+EVT-000071,LN-E00988,2026-06-06,Assistance request,Customer contact,INT-001245,Yes,2026-06-07,1,Not eligible
+EVT-000072,LN-E02079,2026-06-06,Dispute,Customer contact,INT-001256,Yes,2026-06-07,1,Recorded
+EVT-000073,LN-E03358,2026-06-06,Assistance request,Customer contact,INT-001276,Yes,2026-06-07,1,Not eligible
+EVT-000074,LN-E04039,2026-06-06,Bankruptcy notice,Mail notice,,Yes,2026-06-08,2,Recorded
+EVT-000075,LN-E04613,2026-06-07,Bankruptcy notice,Mail notice,,Yes,2026-06-08,1,Recorded
+EVT-000076,LN-E05121,2026-06-07,Assistance request,Customer contact,INT-001388,Yes,2026-06-08,1,Not eligible
+EVT-000077,LN-E00115,2026-06-08,Dispute,Collections contact,INT-001399,Yes,2026-06-09,1,Recorded
+EVT-000078,LN-E01661,2026-06-08,Dispute,Customer contact,INT-001428,Yes,2026-06-09,1,Recorded
+EVT-000079,LN-E02400,2026-06-08,Assistance request,Collections contact,INT-001437,Yes,2026-06-08,0,Not eligible
+EVT-000080,LN-E02602,2026-06-08,Assistance request,Collections contact,INT-001438,Yes,2026-06-08,0,Enrolled
+EVT-000081,LN-E04025,2026-06-08,Dispute,Collections contact,INT-001473,Yes,2026-06-09,1,Recorded
+EVT-000082,LN-E04141,2026-06-08,Dispute,Customer contact,INT-001477,Yes,2026-06-09,1,Recorded
+EVT-000083,LN-E04396,2026-06-08,Assistance request,Customer contact,INT-001484,Yes,2026-06-10,2,Not eligible
+EVT-000084,LN-E02212,2026-06-09,Dispute,Collections contact,INT-001543,Yes,2026-06-10,1,Recorded
+EVT-000085,LN-E04244,2026-06-09,Assistance request,Collections contact,INT-001581,Yes,2026-06-09,0,Enrolled
+EVT-000086,LN-E00278,2026-06-10,Dispute,Customer contact,INT-001605,Yes,2026-06-11,1,Recorded
+EVT-000087,LN-E00898,2026-06-10,Assistance request,Collections contact,INT-001616,Yes,2026-06-12,2,Enrolled
+EVT-000088,LN-E00952,2026-06-10,Dispute,Collections contact,INT-001617,Yes,2026-06-11,1,Recorded
+EVT-000089,LN-E01211,2026-06-10,Debt-management company,Mail notice,,Yes,2026-06-11,1,Recorded
+EVT-000090,LN-E02280,2026-06-10,Assistance request,Customer contact,INT-001636,Yes,2026-06-11,1,Enrolled
+EVT-000091,LN-E02339,2026-06-10,Assistance request,Customer contact,INT-001637,Yes,2026-06-13,3,Enrolled
+EVT-000092,LN-E02647,2026-06-10,Assistance request,Collections contact,INT-001644,Yes,2026-06-11,1,Not eligible
+EVT-000093,LN-E02897,2026-06-10,Assistance request,Collections contact,INT-001648,Yes,2026-06-10,0,Enrolled
+EVT-000094,LN-E03830,2026-06-10,Dispute,Customer contact,INT-001663,Yes,2026-06-12,2,Recorded
+EVT-000095,LN-E04318,2026-06-10,Dispute,Collections contact,INT-001668,Yes,2026-06-10,0,Recorded
+EVT-000096,LN-E00021,2026-06-11,Debt-management company,Mail notice,,Yes,2026-06-14,3,Recorded
+EVT-000097,LN-E00369,2026-06-11,Dispute,Customer contact,INT-001692,Yes,2026-06-13,2,Recorded
+EVT-000098,LN-E00961,2026-06-11,Assistance request,Collections contact,INT-001707,Yes,2026-06-12,1,Enrolled
+EVT-000099,LN-E01693,2026-06-11,Dispute,Customer contact,INT-001720,Yes,2026-06-12,1,Recorded
+EVT-000100,LN-E02450,2026-06-11,Dispute,Collections contact,INT-001732,Yes,2026-06-13,2,Recorded
+EVT-000101,LN-E03652,2026-06-11,Assistance request,Collections contact,INT-001759,Yes,2026-06-13,2,Enrolled
+EVT-000102,LN-E03697,2026-06-11,Assistance request,Collections contact,INT-001761,Yes,2026-06-12,1,Enrolled
+EVT-000103,LN-E03793,2026-06-11,Assistance request,Collections contact,INT-001764,Yes,2026-06-12,1,Enrolled
+EVT-000104,LN-E04025,2026-06-11,Assistance request,Collections contact,INT-001772,Yes,2026-06-14,3,Not eligible
+EVT-000105,LN-E04127,2026-06-11,Assistance request,Collections contact,INT-001775,Yes,2026-06-12,1,Enrolled
+EVT-000106,LN-E00089,2026-06-12,Dispute,Customer contact,INT-001803,Yes,2026-06-13,1,Recorded
+EVT-000107,LN-E01201,2026-06-12,Assistance request,Collections contact,INT-001825,Yes,2026-06-13,1,Not eligible
+EVT-000108,LN-E01995,2026-06-12,Assistance request,Customer contact,INT-001843,Yes,2026-06-14,2,Enrolled
+EVT-000109,LN-E01310,2026-06-13,Dispute,Customer contact,INT-001947,Yes,2026-06-14,1,Recorded
+EVT-000110,LN-E02971,2026-06-13,Assistance request,Customer contact,INT-001967,Yes,2026-06-14,1,Enrolled
+EVT-000111,LN-E03005,2026-06-13,Assistance request,Customer contact,INT-001968,Yes,2026-06-15,2,Not eligible
+EVT-000112,LN-E03222,2026-06-13,Dispute,Customer contact,INT-001973,Yes,2026-06-15,2,Recorded
+EVT-000113,LN-E04207,2026-06-13,Dispute,Customer contact,INT-001994,Yes,2026-06-14,1,Recorded
+EVT-000114,LN-E00103,2026-06-14,Assistance request,Customer contact,INT-002011,Yes,2026-06-15,1,Enrolled
+EVT-000115,LN-E00124,2026-06-14,Assistance request,Customer contact,INT-002012,Yes,2026-06-16,2,Not eligible
+EVT-000116,LN-E05437,2026-06-14,Dispute,Customer contact,INT-002117,Yes,2026-06-15,1,Recorded
+EVT-000117,LN-E04782,2026-06-15,Dispute,Customer contact,INT-002223,Yes,2026-06-15,0,Recorded
+EVT-000118,LN-E05261,2026-06-15,Assistance request,Customer contact,INT-002233,Yes,2026-06-16,1,Enrolled
+EVT-000119,LN-E01426,2026-06-16,Assistance request,Customer contact,INT-002263,Yes,2026-06-17,1,Enrolled
+EVT-000120,LN-E01831,2026-06-16,Assistance request,Customer contact,INT-002276,Yes,2026-06-17,1,Enrolled
+EVT-000121,LN-E03708,2026-06-16,Deceased notification,Mail notice,,Yes,2026-06-17,1,Recorded
+EVT-000122,LN-E03742,2026-06-16,Dispute,Customer contact,INT-002316,Yes,2026-06-17,1,Recorded
+EVT-000123,LN-E04645,2026-06-16,Assistance request,Collections contact,INT-002340,Yes,2026-06-17,1,Not eligible
+EVT-000124,LN-E04685,2026-06-16,Bankruptcy notice,Mail notice,,Yes,2026-06-16,0,Recorded
+EVT-000125,LN-E00417,2026-06-17,Dispute,Customer contact,INT-002374,Yes,2026-06-19,2,Recorded
+EVT-000126,LN-E03109,2026-06-17,Dispute,Customer contact,INT-002423,Yes,2026-06-19,2,Recorded
+EVT-000127,LN-E04719,2026-06-17,Dispute,Collections contact,INT-002451,Yes,2026-06-18,1,Recorded
+EVT-000128,LN-E00285,2026-06-18,Debt-management company,Mail notice,,Yes,2026-06-18,0,Recorded
+EVT-000129,LN-E01513,2026-06-18,Assistance request,Collections contact,INT-002478,Yes,2026-06-18,0,Enrolled
+EVT-000130,LN-E02648,2026-06-18,Assistance request,Customer contact,INT-002498,Yes,2026-06-19,1,Not eligible
+EVT-000131,LN-E03027,2026-06-18,Dispute,Collections contact,INT-002507,Yes,2026-06-20,2,Recorded
+EVT-000132,LN-E03436,2026-06-18,Dispute,Customer contact,INT-002511,Yes,2026-06-20,2,Recorded
+EVT-000133,LN-E03766,2026-06-18,Dispute,Customer contact,INT-002518,Yes,2026-06-20,2,Recorded
+EVT-000134,LN-E03858,2026-06-18,Assistance request,Customer contact,INT-002519,Yes,2026-06-19,1,Not eligible
+EVT-000135,LN-E04270,2026-06-18,Debt-management company,Mail notice,,Yes,2026-06-19,1,Recorded
+EVT-000136,LN-E03388,2026-06-19,Debt-management company,Mail notice,,Yes,2026-06-20,1,Recorded
+EVT-000137,LN-E03469,2026-06-19,Assistance request,Collections contact,INT-002625,Yes,2026-06-20,1,Enrolled
+EVT-000138,LN-E04244,2026-06-19,Assistance request,Collections contact,INT-002639,Yes,2026-06-22,3,Not eligible
+EVT-000139,LN-E04248,2026-06-19,Assistance request,Customer contact,INT-002640,Yes,2026-06-21,2,Enrolled
+EVT-000140,LN-E04706,2026-06-19,Assistance request,Collections contact,INT-002648,Yes,2026-06-21,2,Not eligible
+EVT-000141,LN-E01831,2026-06-20,Assistance request,Customer contact,INT-002696,Yes,2026-06-21,1,Enrolled
+EVT-000142,LN-E03250,2026-06-20,Assistance request,Customer contact,INT-002716,Yes,2026-06-22,2,Not eligible
+EVT-000143,LN-E02473,2026-06-21,Dispute,Customer contact,INT-002798,Yes,2026-06-22,1,Recorded
+EVT-000144,LN-E02637,2026-06-21,Dispute,Customer contact,INT-002804,Yes,2026-06-22,1,Recorded
+EVT-000145,LN-E04274,2026-06-21,Dispute,Customer contact,INT-002836,Yes,2026-06-22,1,Recorded
+EVT-000146,LN-E04967,2026-06-21,Bankruptcy notice,Mail notice,,Yes,2026-06-22,1,Recorded
+EVT-000147,LN-E00967,2026-06-22,Assistance request,Collections contact,INT-002881,Yes,2026-06-23,1,Not eligible
+EVT-000148,LN-E02252,2026-06-22,Assistance request,Customer contact,INT-002902,Yes,2026-06-24,2,Not eligible
+EVT-000149,LN-E02636,2026-06-22,Dispute,Customer contact,INT-002912,Yes,2026-06-23,1,Recorded
+EVT-000150,LN-E02644,2026-06-22,Assistance request,Collections contact,INT-002915,Yes,2026-06-24,2,Enrolled
+EVT-000151,LN-E02696,2026-06-22,Assistance request,Customer contact,INT-002918,Yes,2026-06-24,2,Enrolled
+EVT-000152,LN-E03941,2026-06-22,Dispute,Collections contact,INT-002933,Yes,2026-06-23,1,Recorded
+EVT-000153,LN-E04480,2026-06-22,Deceased notification,Mail notice,,Yes,2026-06-23,1,Recorded
+EVT-000154,LN-E04782,2026-06-22,Dispute,Customer contact,INT-002949,Yes,2026-06-23,1,Recorded
+EVT-000155,LN-E01560,2026-06-23,Assistance request,Customer contact,INT-002992,Yes,2026-06-24,1,Enrolled
+EVT-000156,LN-E02701,2026-06-23,Dispute,Customer contact,INT-003014,Yes,2026-06-25,2,Recorded
+EVT-000157,LN-E04600,2026-06-23,Dispute,Collections contact,INT-003038,Yes,2026-06-25,2,Recorded
+EVT-000158,LN-E04697,2026-06-23,Dispute,Customer contact,INT-003041,Yes,2026-06-25,2,Recorded
+EVT-000159,LN-E04948,2026-06-23,Assistance request,Customer contact,INT-003045,Yes,2026-06-24,1,Enrolled
+EVT-000160,LN-000071,2026-06-23,Assistance request,Customer contact,INT-003057,Yes,2026-06-25,2,Enrolled
+EVT-000161,LN-E00857,2026-06-24,Debt-management company,Mail notice,,Yes,2026-06-25,1,Recorded
+EVT-000162,LN-E01996,2026-06-24,Assistance request,Collections contact,INT-003108,Yes,2026-06-27,3,Enrolled
+EVT-000163,LN-E03253,2026-06-24,Dispute,Customer contact,INT-003136,Yes,2026-06-25,1,Recorded
+EVT-000164,LN-E03899,2026-06-24,Assistance request,Collections contact,INT-003150,Yes,2026-06-24,0,Enrolled
+EVT-000165,LN-E05370,2026-06-24,Assistance request,Collections contact,INT-003181,Yes,2026-06-26,2,Not eligible
+EVT-000166,LN-E00870,2026-06-25,Dispute,Customer contact,INT-003214,Yes,2026-06-27,2,Recorded
+EVT-000167,LN-E01750,2026-06-25,Bankruptcy notice,Mail notice,,Yes,2026-06-27,2,Recorded
+EVT-000168,LN-E02427,2026-06-25,Bankruptcy notice,Mail notice,,Yes,2026-06-27,2,Recorded
+EVT-000169,LN-E03234,2026-06-25,Dispute,Collections contact,INT-003254,Yes,2026-06-26,1,Recorded
+EVT-000170,LN-E00597,2026-06-26,Dispute,Customer contact,INT-003320,Yes,2026-06-27,1,Recorded
+EVT-000171,LN-E01096,2026-06-26,Assistance request,Collections contact,INT-003336,Yes,2026-06-27,1,Enrolled
+EVT-000172,LN-E01678,2026-06-26,Assistance request,Customer contact,INT-003348,Yes,2026-06-27,1,Enrolled
+EVT-000173,LN-E02615,2026-06-26,Bankruptcy notice,Mail notice,,Yes,2026-06-27,1,Recorded
+EVT-000174,LN-E03151,2026-06-26,Assistance request,Customer contact,INT-003373,Yes,2026-06-27,1,Not eligible
+EVT-000175,LN-E04645,2026-06-26,Assistance request,Collections contact,INT-003403,Yes,2026-06-27,1,Enrolled
+EVT-000176,LN-E04914,2026-06-26,Assistance request,Customer contact,INT-003408,Yes,2026-06-28,2,Enrolled
+EVT-000177,LN-000150,2026-06-26,Assistance request,Customer contact,INT-003421,Yes,2026-06-27,1,Enrolled
+EVT-000178,LN-E04340,2026-06-27,Debt-management company,Mail notice,,Yes,2026-06-29,2,Recorded
+EVT-000179,LN-E04897,2026-06-29,Dispute,Customer contact,INT-003667,Yes,2026-06-30,1,Recorded
+EVT-000180,LN-E04982,2026-06-29,Debt-management company,Mail notice,,Yes,2026-06-30,1,Recorded
+EVT-000181,LN-E05433,2026-06-29,Dispute,Customer contact,INT-003675,Yes,2026-06-30,1,Recorded
+EVT-000182,LN-E01413,2026-06-30,Dispute,Collections contact,INT-003712,Yes,2026-07-02,2,Recorded
+EVT-000183,LN-E01708,2026-06-30,Assistance request,Collections contact,INT-003725,Yes,2026-07-02,2,Enrolled
+EVT-000184,LN-E03987,2026-06-30,Dispute,Collections contact,INT-003763,Yes,2026-07-01,1,Recorded
+EVT-000185,LN-E04680,2026-06-30,Assistance request,Customer contact,INT-003777,Yes,2026-07-02,2,Enrolled
+EVT-000186,LN-E05017,2026-07-01,Dispute,Customer contact,INT-003904,Yes,2026-07-02,1,Recorded
+EVT-000187,LN-E00191,2026-07-02,Assistance request,Collections contact,INT-003928,Yes,2026-07-04,2,Enrolled
+EVT-000188,LN-E00422,2026-07-02,Assistance request,Collections contact,INT-003936,Yes,2026-07-02,0,Not eligible
+EVT-000189,LN-E02638,2026-07-02,Debt-management company,Mail notice,,Yes,2026-07-04,2,Recorded
+EVT-000190,LN-E03794,2026-07-02,Assistance request,Customer contact,INT-003995,Yes,2026-07-03,1,Not eligible
+EVT-000191,LN-E03821,2026-07-02,Assistance request,Collections contact,INT-003996,Yes,2026-07-02,0,Enrolled
+EVT-000192,LN-E01568,2026-07-03,Dispute,Customer contact,INT-004068,Yes,2026-07-05,2,Recorded
+EVT-000193,LN-E02218,2026-07-03,Assistance request,Collections contact,INT-004082,Yes,2026-07-05,2,Enrolled
+EVT-000194,LN-E03183,2026-07-03,Assistance request,Customer contact,INT-004102,Yes,2026-07-05,2,Enrolled
+EVT-000195,LN-E03529,2026-07-03,Assistance request,Collections contact,INT-004112,Yes,2026-07-05,2,Enrolled
+EVT-000196,LN-E03835,2026-07-03,Assistance request,Collections contact,INT-004123,Yes,2026-07-05,2,Not eligible
+EVT-000197,LN-E04357,2026-07-03,Assistance request,Customer contact,INT-004137,Yes,2026-07-04,1,Not eligible
+EVT-000198,LN-E02478,2026-07-04,Assistance request,Customer contact,INT-004203,Yes,2026-07-05,1,Not eligible
+EVT-000199,LN-E03212,2026-07-04,Assistance request,Customer contact,INT-004215,Yes,2026-07-05,1,Enrolled
+EVT-000200,LN-E04130,2026-07-04,Dispute,Customer contact,INT-004229,Yes,2026-07-05,1,Recorded
+EVT-000201,LN-E04029,2026-07-05,Dispute,Customer contact,INT-004319,Yes,2026-07-06,1,Recorded
+EVT-000202,LN-E04827,2026-07-05,Dispute,Customer contact,INT-004335,Yes,2026-07-07,2,Recorded
+EVT-000203,LN-E05017,2026-07-05,Dispute,Customer contact,INT-004338,Yes,2026-07-07,2,Recorded
+EVT-000204,LN-E00046,2026-07-06,Dispute,Collections contact,INT-004351,Yes,2026-07-07,1,Recorded
+EVT-000205,LN-E00201,2026-07-06,Bankruptcy notice,Mail notice,,Yes,2026-07-07,1,Recorded
+EVT-000206,LN-E00875,2026-07-06,Dispute,Customer contact,INT-004365,Yes,2026-07-07,1,Recorded
+EVT-000207,LN-E01259,2026-07-06,Dispute,Collections contact,INT-004374,Yes,2026-07-07,1,Recorded
+EVT-000208,LN-E01678,2026-07-06,Assistance request,Customer contact,INT-004388,Yes,2026-07-07,1,Enrolled
+EVT-000209,LN-E03282,2026-07-06,Assistance request,Customer contact,INT-004427,Yes,2026-07-08,2,Enrolled
+EVT-000210,LN-E05017,2026-07-06,Dispute,Customer contact,INT-004459,Yes,2026-07-08,2,Recorded
+EVT-000211,LN-E05023,2026-07-06,Debt-management company,Mail notice,,Yes,2026-07-08,2,Recorded
+EVT-000212,LN-E05433,2026-07-06,Dispute,Customer contact,INT-004464,Yes,2026-07-07,1,Recorded
+EVT-000213,LN-E00210,2026-07-07,Dispute,Customer contact,INT-004479,Yes,2026-07-08,1,Recorded
+EVT-000214,LN-E03460,2026-07-07,Dispute,Customer contact,INT-004549,Yes,2026-07-09,2,Recorded
+EVT-000215,LN-E03589,2026-07-07,Assistance request,Customer contact,INT-004554,Yes,2026-07-08,1,Enrolled
+EVT-000216,LN-E03750,2026-07-07,Bankruptcy notice,Mail notice,,Yes,2026-07-08,1,Recorded
+EVT-000217,LN-E04600,2026-07-07,Assistance request,Collections contact,INT-004574,Yes,2026-07-09,2,Enrolled
+EVT-000218,LN-E05282,2026-07-07,Dispute,Customer contact,INT-004582,Yes,2026-07-08,1,Recorded
+EVT-000219,LN-E02577,2026-07-08,Dispute,Collections contact,INT-004649,Yes,2026-07-10,2,Recorded
+EVT-000220,LN-E03577,2026-07-08,Dispute,Customer contact,INT-004671,Yes,2026-07-10,2,Recorded
+EVT-000221,LN-E04303,2026-07-08,Assistance request,Collections contact,INT-004690,Yes,2026-07-09,1,Not eligible
+EVT-000222,LN-E04628,2026-07-08,Dispute,Collections contact,INT-004696,Yes,2026-07-10,2,Recorded
+EVT-000223,LN-000055,2026-07-08,Assistance request,Customer contact,INT-004722,Yes,2026-07-11,3,Enrolled
+EVT-000224,LN-E01400,2026-07-09,Assistance request,Collections contact,INT-004759,Yes,2026-07-10,1,Not eligible
+EVT-000225,LN-E01772,2026-07-09,Dispute,Collections contact,INT-004766,Yes,2026-07-11,2,Recorded
+EVT-000226,LN-E02076,2026-07-09,Debt-management company,Mail notice,,Yes,2026-07-10,1,Recorded
+EVT-000227,LN-E02249,2026-07-09,Assistance request,Customer contact,INT-004777,Yes,2026-07-10,1,Enrolled
+EVT-000228,LN-E02322,2026-07-09,Assistance request,Collections contact,INT-004780,Yes,2026-07-10,1,Enrolled
+EVT-000229,LN-E02510,2026-07-09,Assistance request,Collections contact,INT-004786,Yes,2026-07-10,1,Enrolled
+EVT-000230,LN-E02564,2026-07-09,Bankruptcy notice,Mail notice,,Yes,2026-07-10,1,Recorded
+EVT-000231,LN-000049,2026-07-09,Dispute,Customer contact,INT-004857,Yes,2026-07-10,1,Recorded
+EVT-000232,LN-000155,2026-07-09,Dispute,Customer contact,INT-004859,Yes,2026-07-10,1,Recorded
+EVT-000233,LN-E00971,2026-07-10,Dispute,Customer contact,INT-004882,Yes,2026-07-11,1,Recorded
+EVT-000234,LN-E01868,2026-07-10,Debt-management company,Mail notice,,Yes,2026-07-10,0,Recorded
+EVT-000235,LN-E02104,2026-07-10,Dispute,Customer contact,INT-004901,Yes,2026-07-12,2,Recorded
+EVT-000236,LN-E04139,2026-07-10,Dispute,Customer contact,INT-004950,Yes,2026-07-11,1,Recorded
+EVT-000237,LN-000018,2026-07-10,Assistance request,Collections contact,INT-004976,Yes,2026-07-11,1,Enrolled
+EVT-000238,LN-E03577,2026-07-11,Dispute,Customer contact,INT-005042,Yes,2026-07-12,1,Recorded
+EVT-000239,LN-E04489,2026-07-11,Assistance request,Customer contact,INT-005057,Yes,2026-07-13,2,Enrolled
+EVT-000240,LN-E00910,2026-07-12,Dispute,Customer contact,INT-005103,Yes,2026-07-14,2,Recorded
+EVT-000241,LN-E02768,2026-07-12,Dispute,Customer contact,INT-005139,Yes,2026-07-13,1,Recorded
+EVT-000242,LN-000155,2026-07-12,Dispute,Customer contact,INT-005183,Yes,2026-07-12,0,Recorded
+EVT-000243,LN-E00905,2026-07-13,Assistance request,Customer contact,INT-005202,Yes,2026-07-14,1,Not eligible
+EVT-000244,LN-E03227,2026-07-13,Debt-management company,Mail notice,,Yes,2026-07-13,0,Recorded
+EVT-000245,LN-E03398,2026-07-13,Dispute,Customer contact,INT-005250,Yes,2026-07-15,2,Recorded
+EVT-000246,LN-E03724,2026-07-13,Assistance request,Customer contact,INT-005261,Yes,2026-07-13,0,Enrolled
+EVT-000247,LN-E03813,2026-07-13,Bankruptcy notice,Mail notice,,Yes,2026-07-14,1,Recorded
+EVT-000248,LN-E03941,2026-07-13,Assistance request,Collections contact,INT-005269,Yes,2026-07-14,1,Not eligible
+EVT-000249,LN-E04293,2026-07-13,Assistance request,Customer contact,INT-005274,Yes,2026-07-16,3,Not eligible
+EVT-000250,LN-E01139,2026-07-14,Debt-management company,Mail notice,,Yes,2026-07-17,3,Recorded
+EVT-000251,LN-E01451,2026-07-14,Dispute,Customer contact,INT-005340,Yes,2026-07-15,1,Recorded
+EVT-000252,LN-E02104,2026-07-14,Dispute,Customer contact,INT-005354,Yes,2026-07-14,0,Recorded
+EVT-000253,LN-E04357,2026-07-14,Assistance request,Customer contact,INT-005404,Yes,2026-07-16,2,Enrolled
+EVT-000254,LN-E02768,2026-07-15,Dispute,Customer contact,INT-005491,Yes,2026-07-17,2,Recorded
+EVT-000255,LN-E03133,2026-07-15,Dispute,Collections contact,INT-005501,Yes,2026-07-15,0,Recorded
+EVT-000256,LN-E03626,2026-07-15,Assistance request,Collections contact,INT-005516,Yes,2026-07-16,1,Not eligible
+EVT-000257,LN-000092,2026-07-15,Dispute,Customer contact,INT-005564,Yes,2026-07-16,1,Recorded
+EVT-000258,LN-E02633,2026-07-16,Assistance request,Customer contact,INT-005616,Yes,2026-07-17,1,Not eligible
+EVT-000259,LN-E04692,2026-07-16,Dispute,Customer contact,INT-005656,Yes,2026-07-17,1,Recorded
+EVT-000260,LN-E01890,2026-07-17,Bankruptcy notice,Mail notice,,Yes,2026-07-19,2,Recorded
+EVT-000261,LN-E00135,2026-07-18,Assistance request,Customer contact,INT-005791,Yes,2026-07-20,2,Enrolled
+EVT-000262,LN-E01545,2026-07-18,Assistance request,Customer contact,INT-005806,Yes,2026-07-19,1,Enrolled
+EVT-000263,LN-E02913,2026-07-18,Dispute,Customer contact,INT-005830,Yes,2026-07-20,2,Recorded
+EVT-000264,LN-E00953,2026-07-19,Assistance request,Customer contact,INT-005888,Yes,2026-07-20,1,Enrolled
+EVT-000265,LN-E02807,2026-07-19,Debt-management company,Mail notice,,Yes,2026-07-20,1,Recorded
+EVT-000266,LN-E05409,2026-07-19,Assistance request,Customer contact,INT-005957,Yes,2026-07-20,1,Enrolled
+EVT-000267,LN-E02047,2026-07-20,Assistance request,Customer contact,INT-006001,Yes,2026-07-21,1,Enrolled
+EVT-000268,LN-E02211,2026-07-20,Assistance request,Customer contact,INT-006005,Yes,2026-07-22,2,Enrolled
+EVT-000269,LN-E02212,2026-07-20,Bankruptcy notice,Mail notice,,Yes,2026-07-22,2,Recorded
+EVT-000270,LN-E02768,2026-07-20,Dispute,Customer contact,INT-006020,Yes,2026-07-22,2,Recorded
+EVT-000271,LN-E03987,2026-07-20,Assistance request,Collections contact,INT-006040,Yes,2026-07-21,1,Not eligible
+EVT-000272,LN-E04068,2026-07-20,Assistance request,Customer contact,INT-006042,Yes,2026-07-22,2,Not eligible
+EVT-000273,LN-E04384,2026-07-20,Dispute,Customer contact,INT-006053,Yes,2026-07-21,1,Recorded
+EVT-000274,LN-E04736,2026-07-20,Assistance request,Customer contact,INT-006062,Yes,2026-07-22,2,Not eligible
+EVT-000275,LN-E03743,2026-07-21,Assistance request,Collections contact,INT-006151,Yes,2026-07-23,2,Enrolled
+EVT-000276,LN-E05069,2026-07-21,Assistance request,Collections contact,INT-006181,Yes,2026-07-22,1,Enrolled
+EVT-000277,LN-E05344,2026-07-21,Assistance request,Collections contact,INT-006189,Yes,2026-07-23,2,Enrolled
+EVT-000278,LN-000295,2026-07-21,Assistance request,Customer contact,INT-006198,Yes,2026-07-21,0,Enrolled
+EVT-000279,LN-E00087,2026-07-22,Dispute,Customer contact,INT-006200,Yes,2026-07-23,1,Recorded
+EVT-000280,LN-E01480,2026-07-22,Dispute,Customer contact,INT-006235,Yes,2026-07-23,1,Recorded
+EVT-000281,LN-E01596,2026-07-22,Assistance request,Customer contact,INT-006238,Yes,2026-07-24,2,Not eligible
+EVT-000282,LN-E01988,2026-07-22,Dispute,Customer contact,INT-006246,Yes,2026-07-23,1,Recorded
+EVT-000283,LN-E03027,2026-07-22,Debt-management company,Mail notice,,Yes,2026-07-23,1,Recorded
+EVT-000284,LN-E03761,2026-07-22,Assistance request,Collections contact,INT-006276,Yes,2026-07-24,2,Not eligible
+EVT-000285,LN-E04916,2026-07-22,Dispute,Collections contact,INT-006301,Yes,2026-07-25,3,Recorded
+EVT-000286,LN-E02477,2026-07-23,Assistance request,Collections contact,INT-006381,Yes,2026-07-24,1,Enrolled
+EVT-000287,LN-E03226,2026-07-23,Assistance request,Customer contact,INT-006396,Yes,2026-07-24,1,Enrolled
+EVT-000288,LN-E03305,2026-07-23,Assistance request,Collections contact,INT-006398,Yes,2026-07-24,1,Enrolled
+EVT-000289,LN-E03346,2026-07-23,Debt-management company,Mail notice,,Yes,2026-07-25,2,Recorded
+EVT-000290,LN-E04705,2026-07-23,Debt-management company,Mail notice,,Yes,2026-07-23,0,Recorded
+EVT-000291,LN-E00897,2026-07-24,Dispute,Customer contact,INT-006477,Yes,2026-07-25,1,Recorded
+EVT-000292,LN-E01821,2026-07-24,Dispute,Customer contact,INT-006494,Yes,2026-07-26,2,Recorded
+EVT-000293,LN-E02581,2026-07-24,Assistance request,Customer contact,INT-006512,Yes,2026-07-25,1,Enrolled
+EVT-000294,LN-E02876,2026-07-24,Dispute,Customer contact,INT-006523,Yes,2026-07-26,2,Recorded
+EVT-000295,LN-E03224,2026-07-24,Dispute,Customer contact,INT-006530,Yes,2026-07-26,2,Recorded
+EVT-000296,LN-E03990,2026-07-24,Dispute,Customer contact,INT-006544,Yes,2026-07-25,1,Recorded
+EVT-000297,LN-E05305,2026-07-24,Assistance request,Collections contact,INT-006574,Yes,2026-07-25,1,Not eligible
+EVT-000298,LN-E00361,2026-07-25,Assistance request,Customer contact,INT-006590,Yes,2026-07-28,3,Enrolled
+EVT-000299,LN-E01267,2026-07-25,Assistance request,Customer contact,INT-006598,Yes,2026-07-25,0,Not eligible
+EVT-000300,LN-E02768,2026-07-25,Dispute,Customer contact,INT-006620,Yes,2026-07-25,0,Recorded
+EVT-000301,LN-E04006,2026-07-25,Assistance request,Customer contact,INT-006641,Yes,2026-07-26,1,Enrolled
+EVT-000302,LN-E05397,2026-07-25,Assistance request,Customer contact,INT-006660,Yes,2026-07-26,1,Enrolled
+EVT-000303,LN-E01398,2026-07-26,Bankruptcy notice,Mail notice,,Yes,2026-07-28,2,Recorded
+EVT-000304,LN-E02491,2026-07-26,Dispute,Customer contact,INT-006719,Yes,2026-07-27,1,Recorded
+EVT-000305,LN-E01370,2026-07-27,Bankruptcy notice,Mail notice,,Yes,2026-07-28,1,Recorded
+EVT-000306,LN-E02712,2026-07-27,Dispute,Customer contact,INT-006827,Yes,2026-07-28,1,Recorded
+EVT-000307,LN-000251,2026-07-27,Assistance request,Customer contact,INT-006883,Yes,2026-07-29,2,Enrolled
+EVT-000308,LN-E00063,2026-07-28,Assistance request,Customer contact,INT-006888,Yes,2026-07-30,2,Enrolled
+EVT-000309,LN-E00693,2026-07-28,Dispute,Customer contact,INT-006896,Yes,2026-07-30,2,Recorded
+EVT-000310,LN-E00872,2026-07-28,Dispute,Customer contact,INT-006901,Yes,2026-07-28,0,Recorded
+EVT-000311,LN-E00874,2026-07-28,Dispute,Customer contact,INT-006902,Yes,2026-07-30,2,Recorded
+EVT-000312,LN-E03278,2026-07-28,Dispute,Collections contact,INT-006953,Yes,2026-07-30,2,Recorded
+EVT-000313,LN-E03740,2026-07-28,Assistance request,Collections contact,INT-006961,Yes,2026-07-30,2,Enrolled
+EVT-000314,LN-E03766,2026-07-28,Dispute,Collections contact,INT-006963,Yes,2026-07-29,1,Recorded
+EVT-000315,LN-E03815,2026-07-28,Dispute,Customer contact,INT-006964,Yes,2026-07-28,0,Recorded
+EVT-000316,LN-000526,2026-07-28,Assistance request,Customer contact,INT-006995,Yes,2026-07-31,3,Not eligible
+EVT-000317,LN-E00375,2026-07-29,Assistance request,Customer contact,INT-007007,Yes,2026-07-30,1,Not eligible
+EVT-000318,LN-E00426,2026-07-29,Assistance request,Customer contact,INT-007009,Yes,2026-07-30,1,Enrolled
+EVT-000319,LN-E01430,2026-07-29,Assistance request,Collections contact,INT-007030,Yes,2026-07-30,1,Enrolled
+EVT-000320,LN-E01809,2026-07-29,Dispute,Customer contact,INT-007035,Yes,2026-07-30,1,Recorded
+EVT-000321,LN-E02451,2026-07-29,Assistance request,Collections contact,INT-007047,Yes,2026-07-30,1,Enrolled
+EVT-000322,LN-E00047,2026-07-30,Dispute,Customer contact,INT-007092,Yes,2026-07-31,1,Recorded
+EVT-000323,LN-E00441,2026-07-30,Dispute,Customer contact,INT-007103,Yes,2026-07-31,1,Recorded
+EVT-000324,LN-E01204,2026-07-30,Dispute,Customer contact,INT-007119,Yes,2026-07-31,1,Recorded
+EVT-000325,LN-E01210,2026-07-30,Assistance request,Customer contact,INT-007120,Yes,2026-08-01,2,Enrolled
+EVT-000326,LN-E01884,2026-07-30,Assistance request,Customer contact,INT-007131,Yes,2026-07-31,1,Not eligible
+EVT-000327,LN-E02043,2026-07-30,Assistance request,Customer contact,INT-007133,Yes,2026-08-01,2,Enrolled
+EVT-000328,LN-E02067,2026-07-30,Assistance request,Collections contact,INT-007134,Yes,2026-07-31,1,Not eligible
+EVT-000329,LN-E03676,2026-07-30,Assistance request,Collections contact,INT-007171,Yes,2026-07-31,1,Not eligible
+EVT-000330,LN-E04614,2026-07-30,Assistance request,Collections contact,INT-007196,Yes,2026-07-31,1,Not eligible
+EVT-000331,LN-E04916,2026-07-30,Assistance request,Collections contact,INT-007202,Yes,2026-07-31,1,Not eligible
+EVT-000332,LN-E00590,2026-07-31,Assistance request,Customer contact,INT-007238,Yes,2026-08-03,3,Enrolled
+EVT-000333,LN-E00919,2026-07-31,Assistance request,Customer contact,INT-007240,Yes,2026-08-02,2,Not eligible
+EVT-000334,LN-E04384,2026-07-31,Dispute,Collections contact,INT-007332,Yes,2026-08-01,1,Recorded
+EVT-000335,LN-E04494,2026-08-01,Dispute,Customer contact,INT-007420,Yes,2026-08-02,1,Recorded
+EVT-000336,LN-E00710,2026-08-02,Assistance request,Customer contact,INT-007451,Yes,2026-08-04,2,Enrolled
+EVT-000337,LN-E01194,2026-08-03,Assistance request,Collections contact,INT-007547,Yes,2026-08-04,1,Enrolled
+EVT-000338,LN-E02630,2026-08-03,Assistance request,Collections contact,INT-007581,Yes,2026-08-05,2,Enrolled
+EVT-000339,LN-E04628,2026-08-03,Assistance request,Customer contact,INT-007622,Yes,2026-08-04,1,Not eligible
+EVT-000340,LN-E04633,2026-08-03,Assistance request,Customer contact,INT-007623,Yes,2026-08-04,1,Enrolled
+EVT-000341,LN-E05189,2026-08-03,Bankruptcy notice,Mail notice,,Yes,2026-08-04,1,Recorded
+EVT-000342,LN-E01005,2026-08-04,Dispute,Customer contact,INT-007670,Yes,2026-08-05,1,Recorded
+EVT-000343,LN-E02108,2026-08-04,Dispute,Collections contact,INT-007686,Yes,2026-08-05,1,Recorded
+EVT-000344,LN-E02151,2026-08-04,Assistance request,Customer contact,INT-007689,Yes,2026-08-07,3,Enrolled
+EVT-000345,LN-E03210,2026-08-04,Assistance request,Collections contact,INT-007712,Yes,2026-08-06,2,Enrolled
+EVT-000346,LN-E03797,2026-08-04,Dispute,Customer contact,INT-007731,Yes,2026-08-05,1,Recorded
+EVT-000347,LN-E04173,2026-08-04,Assistance request,Collections contact,INT-007743,Yes,2026-08-05,1,Enrolled
+EVT-000348,LN-E04455,2026-08-04,Dispute,Customer contact,INT-007751,Yes,2026-08-05,1,Recorded
+EVT-000349,LN-E04573,2026-08-04,Bankruptcy notice,Mail notice,,Yes,2026-08-05,1,Recorded
+EVT-000350,LN-E04706,2026-08-04,Assistance request,Collections contact,INT-007758,Yes,2026-08-06,2,Enrolled
+EVT-000351,LN-E00608,2026-08-05,Dispute,Collections contact,INT-007799,Yes,2026-08-06,1,Recorded
+EVT-000352,LN-E04406,2026-08-05,Dispute,Customer contact,INT-007862,Yes,2026-08-06,1,Recorded
+EVT-000353,LN-E04636,2026-08-05,Assistance request,Customer contact,INT-007871,Yes,2026-08-07,2,Enrolled
+EVT-000354,LN-E02519,2026-08-06,Debt-management company,Mail notice,,Yes,2026-08-07,1,Recorded
+EVT-000355,LN-E03530,2026-08-06,Assistance request,Collections contact,INT-007977,Yes,2026-08-07,1,Enrolled
+EVT-000356,LN-000199,2026-08-06,Assistance request,Customer contact,INT-008022,Yes,2026-08-07,1,Not eligible
+EVT-000357,LN-E00714,2026-08-07,Dispute,Collections contact,INT-008039,Yes,2026-08-08,1,Recorded
+EVT-000358,LN-E01086,2026-08-07,Dispute,Collections contact,INT-008046,Yes,2026-08-07,0,Recorded
+EVT-000359,LN-E01400,2026-08-07,Dispute,Collections contact,INT-008055,Yes,2026-08-09,2,Recorded
+EVT-000360,LN-E01446,2026-08-08,Assistance request,Customer contact,INT-008180,Yes,2026-08-10,2,Enrolled
+EVT-000361,LN-E04127,2026-08-08,Assistance request,Customer contact,INT-008226,Yes,2026-08-09,1,Enrolled
+EVT-000362,LN-E00724,2026-08-10,Debt-management company,Mail notice,,Yes,2026-08-12,2,Recorded
+EVT-000363,LN-E01692,2026-08-10,Dispute,Customer contact,INT-008378,Yes,2026-08-11,1,Recorded
+EVT-000364,LN-E01863,2026-08-10,Assistance request,Collections contact,INT-008383,Yes,2026-08-11,1,Not eligible
+EVT-000365,LN-E02668,2026-08-10,Dispute,Collections contact,INT-008398,Yes,2026-08-11,1,Recorded
+EVT-000366,LN-E04489,2026-08-10,Assistance request,Customer contact,INT-008434,Yes,2026-08-10,0,Not eligible
+EVT-000367,LN-E04910,2026-08-10,Assistance request,Customer contact,INT-008442,Yes,2026-08-12,2,Enrolled
+EVT-000368,LN-E05265,2026-08-10,Debt-management company,Mail notice,,Yes,2026-08-11,1,Recorded
+EVT-000369,LN-E05396,2026-08-10,Bankruptcy notice,Mail notice,,Yes,2026-08-11,1,Recorded
+EVT-000370,LN-E00187,2026-08-11,Assistance request,Collections contact,INT-008477,Yes,2026-08-12,1,Not eligible
+EVT-000371,LN-E00967,2026-08-11,Dispute,Collections contact,INT-008497,Yes,2026-08-14,3,Recorded
+EVT-000372,LN-E01349,2026-08-11,Assistance request,Customer contact,INT-008513,Yes,2026-08-12,1,Enrolled
+EVT-000373,LN-E01621,2026-08-11,Dispute,Customer contact,INT-008516,Yes,2026-08-12,1,Recorded
+EVT-000374,LN-E02360,2026-08-11,Dispute,Collections contact,INT-008526,Yes,2026-08-14,3,Recorded
+EVT-000375,LN-E00076,2026-08-12,Assistance request,Collections contact,INT-008605,Yes,2026-08-13,1,Enrolled
+EVT-000376,LN-E00697,2026-08-12,Assistance request,Collections contact,INT-008624,Yes,2026-08-13,1,Enrolled
+EVT-000377,LN-E01914,2026-08-12,Assistance request,Customer contact,INT-008647,Yes,2026-08-14,2,Not eligible
+EVT-000378,LN-E03133,2026-08-12,Assistance request,Collections contact,INT-008672,Yes,2026-08-14,2,Enrolled
+EVT-000379,LN-E04553,2026-08-12,Assistance request,Customer contact,INT-008698,Yes,2026-08-13,1,Enrolled
+EVT-000380,LN-E04734,2026-08-12,Assistance request,Collections contact,INT-008701,Yes,2026-08-13,1,Enrolled
+EVT-000381,LN-E05093,2026-08-12,Dispute,Customer contact,INT-008711,Yes,2026-08-12,0,Recorded
+EVT-000382,LN-E01349,2026-08-13,Assistance request,Customer contact,INT-008754,Yes,2026-08-14,1,Not eligible
+EVT-000383,LN-E03338,2026-08-13,Assistance request,Customer contact,INT-008803,Yes,2026-08-14,1,Enrolled
+EVT-000384,LN-E04014,2026-08-13,Assistance request,Collections contact,INT-008813,Yes,2026-08-14,1,Not eligible
+EVT-000385,LN-E04743,2026-08-13,Assistance request,Customer contact,INT-008826,Yes,2026-08-15,2,Enrolled
+EVT-000386,LN-E05279,2026-08-13,Dispute,Customer contact,INT-008835,Yes,2026-08-13,0,Recorded
+EVT-000387,LN-000052,2026-08-13,Assistance request,Collections contact,INT-008839,Yes,2026-08-14,1,Enrolled
+EVT-000388,LN-000667,2026-08-13,Dispute,Customer contact,INT-008852,Yes,2026-08-15,2,Recorded
+EVT-000389,LN-E00102,2026-08-14,Assistance request,Customer contact,INT-008855,Yes,2026-08-16,2,Enrolled
+EVT-000390,LN-E05365,2026-08-14,Assistance request,Customer contact,INT-008939,Yes,2026-08-15,1,Enrolled
+EVT-000391,LN-E01394,2026-08-15,Debt-management company,Mail notice,,Yes,2026-08-17,2,Recorded
+EVT-000392,LN-E02262,2026-08-15,Assistance request,Customer contact,INT-008996,Yes,2026-08-16,1,Enrolled
+EVT-000393,LN-E05259,2026-08-15,Bankruptcy notice,Mail notice,,Yes,2026-08-16,1,Recorded
+EVT-000394,LN-E00186,2026-08-16,Debt-management company,Mail notice,,Yes,2026-08-18,2,Recorded
+EVT-000395,LN-E02163,2026-08-16,Dispute,Customer contact,INT-009085,Yes,2026-08-17,1,Recorded
+EVT-000396,LN-E00782,2026-08-17,Dispute,Customer contact,INT-009175,Yes,2026-08-18,1,Recorded
+EVT-000397,LN-E01423,2026-08-17,Assistance request,Customer contact,INT-009185,Yes,2026-08-19,2,Enrolled
+EVT-000398,LN-E02815,2026-08-17,Dispute,Collections contact,INT-009210,Yes,2026-08-18,1,Recorded
+EVT-000399,LN-E04392,2026-08-17,Dispute,Customer contact,INT-009235,Yes,2026-08-19,2,Recorded
+EVT-000400,LN-E05100,2026-08-17,Dispute,Customer contact,INT-009252,Yes,2026-08-18,1,Recorded
+EVT-000401,LN-E05151,2026-08-17,Bankruptcy notice,Mail notice,,Yes,2026-08-18,1,Recorded
+EVT-000402,LN-E00388,2026-08-18,Dispute,Customer contact,INT-009278,Yes,2026-08-19,1,Recorded
+EVT-000403,LN-E00467,2026-08-18,Assistance request,Collections contact,INT-009281,Yes,2026-08-19,1,Enrolled
+EVT-000404,LN-E00984,2026-08-18,Debt-management company,Mail notice,,Yes,2026-08-20,2,Recorded
+EVT-000405,LN-E01113,2026-08-18,Assistance request,Customer contact,INT-009293,Yes,2026-08-19,1,Enrolled
+EVT-000406,LN-E03424,2026-08-18,Dispute,Customer contact,INT-009333,Yes,2026-08-19,1,Recorded
+EVT-000407,LN-000365,2026-08-18,Debt-management company,Mail notice,,Yes,2026-08-18,0,Recorded
+EVT-000408,LN-E00006,2026-08-19,Assistance request,Customer contact,INT-009394,Yes,2026-08-21,2,Not eligible
+EVT-000409,LN-E01115,2026-08-19,Assistance request,Collections contact,INT-009430,Yes,2026-08-20,1,Enrolled
+EVT-000410,LN-E01234,2026-08-19,Assistance request,Customer contact,INT-009433,Yes,2026-08-21,2,Not eligible
+EVT-000411,LN-E01887,2026-08-19,Assistance request,Collections contact,INT-009449,Yes,2026-08-20,1,Enrolled
+EVT-000412,LN-E02163,2026-08-19,Dispute,Customer contact,INT-009456,Yes,2026-08-20,1,Recorded
+EVT-000413,LN-E04246,2026-08-19,Bankruptcy notice,Mail notice,,Yes,2026-08-22,3,Recorded
+EVT-000414,LN-E05447,2026-08-19,Dispute,Customer contact,INT-009511,Yes,2026-08-19,0,Recorded
+EVT-000415,LN-E00172,2026-08-20,Assistance request,Collections contact,INT-009532,Yes,2026-08-21,1,Enrolled
+EVT-000416,LN-E00855,2026-08-20,Debt-management company,Mail notice,,Yes,2026-08-23,3,Recorded
+EVT-000417,LN-E03180,2026-08-20,Assistance request,Collections contact,INT-009579,Yes,2026-08-21,1,Not eligible
+EVT-000418,LN-E04327,2026-08-20,Dispute,Collections contact,INT-009595,Yes,2026-08-22,2,Recorded
+EVT-000419,LN-E05267,2026-08-20,Deceased notification,Mail notice,,Yes,2026-08-21,1,Recorded
+EVT-000420,LN-000225,2026-08-20,Assistance request,Collections contact,INT-009615,Yes,2026-08-20,0,Enrolled
+EVT-000421,LN-000274,2026-08-20,Assistance request,Collections contact,INT-009616,Yes,2026-08-22,2,Enrolled
+EVT-000422,LN-E00115,2026-08-21,Dispute,Customer contact,INT-009633,Yes,2026-08-22,1,Recorded
+EVT-000423,LN-E00686,2026-08-21,Assistance request,Customer contact,INT-009641,Yes,2026-08-23,2,Enrolled
+EVT-000424,LN-E01031,2026-08-21,Assistance request,Customer contact,INT-009646,Yes,2026-08-22,1,Enrolled
+EVT-000425,LN-E01034,2026-08-21,Bankruptcy notice,Mail notice,,Yes,2026-08-22,1,Recorded
+EVT-000426,LN-E01930,2026-08-21,Assistance request,Customer contact,INT-009659,Yes,2026-08-22,1,Not eligible
+EVT-000427,LN-E02189,2026-08-21,Dispute,Customer contact,INT-009669,Yes,2026-08-22,1,Recorded
+EVT-000428,LN-E02631,2026-08-21,Assistance request,Collections contact,INT-009680,Yes,2026-08-22,1,Enrolled
+EVT-000429,LN-E04794,2026-08-21,Assistance request,Customer contact,INT-009731,Yes,2026-08-22,1,Enrolled
+EVT-000430,LN-E05368,2026-08-21,Debt-management company,Mail notice,,Yes,2026-08-22,1,Recorded
+EVT-000431,LN-000366,2026-08-21,Dispute,Collections contact,INT-009754,Yes,2026-08-23,2,Recorded
+EVT-000432,LN-000507,2026-08-21,Dispute,Customer contact,INT-009757,Yes,2026-08-22,1,Recorded
+EVT-000433,LN-E02264,2026-08-22,Assistance request,Customer contact,INT-009797,Yes,2026-08-23,1,Enrolled
+EVT-000434,LN-E01234,2026-08-23,Assistance request,Customer contact,INT-009867,Yes,2026-08-25,2,Not eligible
+EVT-000435,LN-E02556,2026-08-23,Assistance request,Customer contact,INT-009894,Yes,2026-08-24,1,Not eligible
+EVT-000436,LN-E00661,2026-08-24,Dispute,Collections contact,INT-009967,Yes,2026-08-25,1,Recorded
+EVT-000437,LN-E01584,2026-08-24,Dispute,Customer contact,INT-009984,Yes,2026-08-25,1,Recorded
+EVT-000438,LN-E02306,2026-08-24,Bankruptcy notice,Mail notice,,Yes,2026-08-26,2,Recorded
+EVT-000439,LN-E02483,2026-08-24,Dispute,Collections contact,INT-010003,Yes,2026-08-25,1,Recorded
+EVT-000440,LN-E05278,2026-08-24,Dispute,Collections contact,INT-010050,Yes,2026-08-25,1,Recorded
+EVT-000441,LN-000496,2026-08-24,Assistance request,Collections contact,INT-010060,Yes,2026-08-26,2,Not eligible
+EVT-000442,LN-E00702,2026-08-25,Dispute,Customer contact,INT-010077,Yes,2026-08-26,1,Recorded
+EVT-000443,LN-E02481,2026-08-25,Assistance request,Collections contact,INT-010117,Yes,2026-08-26,1,Not eligible
+EVT-000444,LN-E03062,2026-08-25,Assistance request,Collections contact,INT-010134,Yes,2026-08-26,1,Enrolled
+EVT-000445,LN-E03401,2026-08-25,Dispute,Collections contact,INT-010140,Yes,2026-08-27,2,Recorded
+EVT-000446,LN-E04836,2026-08-25,Bankruptcy notice,Mail notice,,Yes,2026-08-26,1,Recorded
+EVT-000447,LN-000776,2026-08-25,Dispute,Customer contact,INT-010190,Yes,2026-08-26,1,Recorded
+EVT-000448,LN-E00562,2026-08-26,Assistance request,Customer contact,INT-010207,Yes,2026-08-27,1,Not eligible
+EVT-000449,LN-E03714,2026-08-26,Assistance request,Collections contact,INT-010260,Yes,2026-08-27,1,Enrolled
+EVT-000450,LN-E03854,2026-08-26,Dispute,Customer contact,INT-010263,Yes,2026-08-28,2,Recorded
+EVT-000451,LN-E00612,2026-08-27,Assistance request,Customer contact,INT-010327,Yes,2026-08-29,2,Not eligible
+EVT-000452,LN-E01234,2026-08-27,Assistance request,Customer contact,INT-010339,Yes,2026-08-27,0,Enrolled
+EVT-000453,LN-E02481,2026-08-27,Assistance request,Collections contact,INT-010368,Yes,2026-08-29,2,Enrolled
+EVT-000454,LN-E02959,2026-08-27,Assistance request,Collections contact,INT-010374,Yes,2026-08-27,0,Enrolled
+EVT-000455,LN-E03484,2026-08-27,Dispute,Customer contact,INT-010387,Yes,2026-08-29,2,Recorded
+EVT-000456,LN-E03617,2026-08-27,Bankruptcy notice,Mail notice,,Yes,2026-08-27,0,Recorded
+EVT-000457,LN-E03922,2026-08-27,Debt-management company,Mail notice,,Yes,2026-08-29,2,Recorded
+EVT-000458,LN-E03947,2026-08-27,Dispute,Customer contact,INT-010400,Yes,2026-08-29,2,Recorded
+EVT-000459,LN-E05315,2026-08-27,Assistance request,Customer contact,INT-010420,Yes,2026-08-29,2,Enrolled
+EVT-000460,LN-E00967,2026-08-28,Assistance request,Collections contact,INT-010448,Yes,2026-08-29,1,Not eligible
+EVT-000461,LN-E01309,2026-08-28,Assistance request,Customer contact,INT-010455,Yes,2026-08-30,2,Enrolled
+EVT-000462,LN-E01785,2026-08-28,Assistance request,Collections contact,INT-010461,Yes,2026-08-30,2,Enrolled
+EVT-000463,LN-E04651,2026-08-28,Assistance request,Customer contact,INT-010515,Yes,2026-08-30,2,Enrolled
+EVT-000464,LN-000078,2026-08-28,Debt-management company,Mail notice,,Yes,2026-08-29,1,Recorded
+EVT-000465,LN-E00208,2026-08-29,Bankruptcy notice,Mail notice,,Yes,2026-08-30,1,Recorded
+EVT-000466,LN-E00621,2026-08-29,Assistance request,Customer contact,INT-010547,Yes,2026-08-30,1,Not eligible
+EVT-000467,LN-E00906,2026-08-29,Debt-management company,Mail notice,,Yes,2026-08-30,1,Recorded
+EVT-000468,LN-E04828,2026-08-29,Assistance request,Customer contact,INT-010618,Yes,2026-08-31,2,Enrolled
+EVT-000469,LN-E00171,2026-08-30,Assistance request,Customer contact,INT-010651,Yes,2026-08-30,0,Not eligible
+EVT-000470,LN-E00466,2026-08-30,Dispute,Customer contact,INT-010656,Yes,2026-08-31,1,Recorded
+EVT-000471,LN-E00877,2026-08-30,Dispute,Customer contact,INT-010665,Yes,2026-09-01,2,Recorded
+EVT-000472,LN-E02299,2026-08-30,Assistance request,Customer contact,INT-010680,Yes,2026-08-31,1,Enrolled
+EVT-000473,LN-E03143,2026-08-30,Dispute,Customer contact,INT-010690,Yes,2026-09-01,2,Recorded
+EVT-000474,LN-E03769,2026-08-30,Assistance request,Customer contact,INT-010697,Yes,2026-08-30,0,Enrolled
+EVT-000475,LN-E00518,2026-08-31,Dispute,Customer contact,INT-010750,Yes,2026-09-02,2,Recorded
+EVT-000476,LN-E01128,2026-08-31,Assistance request,Customer contact,INT-010760,Yes,2026-08-31,0,Enrolled
+EVT-000477,LN-E01692,2026-08-31,Assistance request,Collections contact,INT-010773,Yes,2026-08-31,0,Enrolled
+EVT-000478,LN-E03618,2026-08-31,Assistance request,Customer contact,INT-010809,Yes,2026-09-01,1,Enrolled
+EVT-000479,LN-E04370,2026-08-31,Assistance request,Collections contact,INT-010823,Yes,2026-09-02,2,Not eligible
+EVT-000480,LN-000352,2026-08-31,Dispute,Customer contact,INT-010863,Yes,2026-09-01,1,Recorded
+EVT-000481,LN-E03113,2026-09-01,Assistance request,Customer contact,INT-010937,Yes,2026-09-02,1,Enrolled
+EVT-000482,LN-E03922,2026-09-01,Assistance request,Collections contact,INT-010950,Yes,2026-09-03,2,Enrolled
+EVT-000483,LN-000334,2026-09-01,Dispute,Collections contact,INT-010980,Yes,2026-09-03,2,Recorded
+EVT-000484,LN-000392,2026-09-01,Assistance request,Collections contact,INT-010981,Yes,2026-09-03,2,Not eligible
+EVT-000485,LN-E02632,2026-09-02,Dispute,Collections contact,INT-011048,Yes,2026-09-03,1,Recorded
+EVT-000486,LN-E02869,2026-09-02,Assistance request,Collections contact,INT-011052,Yes,2026-09-04,2,Enrolled
+EVT-000487,LN-E03143,2026-09-02,Dispute,Customer contact,INT-011056,Yes,2026-09-03,1,Recorded
+EVT-000488,LN-E05179,2026-09-02,Assistance request,Collections contact,INT-011099,Yes,2026-09-02,0,Enrolled
+EVT-000489,LN-E00441,2026-09-03,Assistance request,Customer contact,INT-011134,Yes,2026-09-03,0,Not eligible
+EVT-000490,LN-E00616,2026-09-03,Bankruptcy notice,Mail notice,,Yes,2026-09-04,1,Recorded
+EVT-000491,LN-E00782,2026-09-03,Assistance request,Collections contact,INT-011142,Yes,2026-09-05,2,Enrolled
+EVT-000492,LN-E00795,2026-09-03,Dispute,Customer contact,INT-011144,Yes,2026-09-03,0,Recorded
+EVT-000493,LN-E03615,2026-09-03,Assistance request,Collections contact,INT-011196,Yes,2026-09-04,1,Not eligible
+EVT-000494,LN-E03809,2026-09-03,Dispute,Customer contact,INT-011201,Yes,2026-09-05,2,Recorded
+EVT-000495,LN-E04588,2026-09-03,Dispute,Customer contact,INT-011214,Yes,2026-09-05,2,Recorded
+EVT-000496,LN-E04749,2026-09-03,Assistance request,Collections contact,INT-011218,Yes,2026-09-06,3,Not eligible
+EVT-000497,LN-E00921,2026-09-04,Debt-management company,Mail notice,,Yes,2026-09-05,1,Recorded
+EVT-000498,LN-E02019,2026-09-04,Dispute,Customer contact,INT-011291,Yes,2026-09-06,2,Recorded
+EVT-000499,LN-E04208,2026-09-04,Assistance request,Customer contact,INT-011330,Yes,2026-09-06,2,Enrolled
+EVT-000500,LN-E04701,2026-09-04,Debt-management company,Mail notice,,Yes,2026-09-06,2,Recorded
+EVT-000501,LN-E01320,2026-09-05,Dispute,Customer contact,INT-011383,Yes,2026-09-06,1,Recorded
+EVT-000502,LN-E01992,2026-09-05,Dispute,Customer contact,INT-011392,Yes,2026-09-07,2,Recorded
+EVT-000503,LN-E02929,2026-09-05,Assistance request,Customer contact,INT-011408,Yes,2026-09-06,1,Enrolled
+EVT-000504,LN-E00788,2026-09-06,Bankruptcy notice,Mail notice,,Yes,2026-09-08,2,Recorded
+EVT-000505,LN-E02693,2026-09-06,Assistance request,Customer contact,INT-011501,Yes,2026-09-07,1,Enrolled
+EVT-000506,LN-E05191,2026-09-06,Assistance request,Customer contact,INT-011525,Yes,2026-09-07,1,Enrolled
+EVT-000507,LN-E00039,2026-09-07,Assistance request,Collections contact,INT-011550,Yes,2026-09-08,1,Enrolled
+EVT-000508,LN-E01230,2026-09-07,Assistance request,Customer contact,INT-011575,Yes,2026-09-08,1,Enrolled
+EVT-000509,LN-E02247,2026-09-07,Dispute,Customer contact,INT-011594,Yes,2026-09-10,3,Recorded
+EVT-000510,LN-E05026,2026-09-07,Assistance request,Customer contact,INT-011652,Yes,2026-09-08,1,Not eligible
+EVT-000511,LN-E05305,2026-09-07,Dispute,Collections contact,INT-011664,Yes,2026-09-08,1,Recorded
+EVT-000512,LN-000060,2026-09-07,Dispute,Customer contact,INT-011667,Yes,2026-09-09,2,Recorded
+EVT-000513,LN-000290,2026-09-07,Assistance request,Collections contact,INT-011671,Yes,2026-09-07,0,Not eligible
+EVT-000514,LN-000496,2026-09-07,Assistance request,Collections contact,INT-011680,Yes,2026-09-08,1,Not eligible
+EVT-000515,LN-E00098,2026-09-08,Assistance request,Collections contact,INT-011694,Yes,2026-09-10,2,Not eligible
+EVT-000516,LN-E00187,2026-09-08,Assistance request,Collections contact,INT-011696,Yes,2026-09-09,1,Enrolled
+EVT-000517,LN-E00197,2026-09-08,Assistance request,Customer contact,INT-011697,Yes,2026-09-10,2,Enrolled
+EVT-000518,LN-E00315,2026-09-08,Assistance request,Customer contact,INT-011701,Yes,2026-09-09,1,Enrolled
+EVT-000519,LN-E04355,2026-09-08,Assistance request,Customer contact,INT-011762,Yes,2026-09-09,1,Enrolled
+EVT-000520,LN-E00001,2026-09-09,Dispute,Customer contact,INT-011800,Yes,2026-09-10,1,Recorded
+EVT-000521,LN-E00778,2026-09-09,Assistance request,Collections contact,INT-011812,Yes,2026-09-11,2,Enrolled
+EVT-000522,LN-E01245,2026-09-09,Dispute,Collections contact,INT-011823,Yes,2026-09-09,0,Recorded
+EVT-000523,LN-E02693,2026-09-09,Assistance request,Customer contact,INT-011861,Yes,2026-09-10,1,Enrolled
+EVT-000524,LN-E04274,2026-09-09,Assistance request,Customer contact,INT-011889,Yes,2026-09-11,2,Not eligible
+EVT-000525,LN-E04594,2026-09-09,Dispute,Collections contact,INT-011898,Yes,2026-09-11,2,Recorded
+EVT-000526,LN-E04653,2026-09-09,Assistance request,Collections contact,INT-011900,Yes,2026-09-10,1,Enrolled
+EVT-000527,LN-E05025,2026-09-09,Assistance request,Collections contact,INT-011909,Yes,2026-09-10,1,Not eligible
+EVT-000528,LN-E00593,2026-09-10,Assistance request,Collections contact,INT-011946,Yes,2026-09-11,1,Enrolled
+EVT-000529,LN-E00795,2026-09-10,Dispute,Customer contact,INT-011952,Yes,2026-09-10,0,Recorded
+EVT-000530,LN-E01789,2026-09-10,Dispute,Collections contact,INT-011979,Yes,2026-09-11,1,Recorded
+EVT-000531,LN-E04550,2026-09-10,Assistance request,Customer contact,INT-012034,Yes,2026-09-11,1,Enrolled
+EVT-000532,LN-E05475,2026-09-10,Assistance request,Collections contact,INT-012052,Yes,2026-09-11,1,Enrolled
+EVT-000533,LN-000471,2026-09-10,Bankruptcy notice,Mail notice,,Yes,2026-09-11,1,Recorded
+EVT-000534,LN-E00893,2026-09-11,Assistance request,Collections contact,INT-012088,Yes,2026-09-13,2,Enrolled
+EVT-000535,LN-E01330,2026-09-11,Assistance request,Collections contact,INT-012096,Yes,2026-09-13,2,Enrolled
+EVT-000536,LN-E01843,2026-09-11,Bankruptcy notice,Mail notice,,Yes,2026-09-13,2,Recorded
+EVT-000537,LN-E02717,2026-09-11,Bankruptcy notice,Mail notice,,Yes,2026-09-11,0,Recorded
+EVT-000538,LN-E03477,2026-09-11,Deceased notification,Mail notice,,Yes,2026-09-13,2,Recorded
+EVT-000539,LN-E04918,2026-09-11,Dispute,Customer contact,INT-012159,Yes,2026-09-12,1,Recorded
+EVT-000540,LN-000138,2026-09-11,Assistance request,Customer contact,INT-012166,Yes,2026-09-12,1,Enrolled
+EVT-000541,LN-000361,2026-09-11,Assistance request,Collections contact,INT-012177,Yes,2026-09-13,2,Enrolled
+EVT-000542,LN-000829,2026-09-11,Dispute,Customer contact,INT-012190,Yes,2026-09-13,2,Recorded
+EVT-000543,LN-E02140,2026-09-12,Bankruptcy notice,Mail notice,,Yes,2026-09-14,2,Recorded
+EVT-000544,LN-E02929,2026-09-12,Assistance request,Customer contact,INT-012244,Yes,2026-09-13,1,Not eligible
+EVT-000545,LN-E00004,2026-09-13,Dispute,Customer contact,INT-012305,Yes,2026-09-15,2,Recorded
+EVT-000546,LN-E00261,2026-09-13,Debt-management company,Mail notice,,Yes,2026-09-14,1,Recorded
+EVT-000547,LN-E01265,2026-09-13,Dispute,Customer contact,INT-012326,Yes,2026-09-15,2,Recorded
+EVT-000548,LN-E03839,2026-09-13,Assistance request,Customer contact,INT-012361,Yes,2026-09-14,1,Enrolled
+EVT-000549,LN-E03859,2026-09-13,Debt-management company,Mail notice,,Yes,2026-09-14,1,Recorded
+EVT-000550,LN-E05245,2026-09-13,Debt-management company,Mail notice,,Yes,2026-09-13,0,Recorded
+EVT-000551,LN-E00266,2026-09-14,Dispute,Customer contact,INT-012405,Yes,2026-09-14,0,Recorded
+EVT-000552,LN-E02510,2026-09-14,Dispute,Customer contact,INT-012450,Yes,2026-09-14,0,Recorded
+EVT-000553,LN-E03841,2026-09-14,Dispute,Customer contact,INT-012466,Yes,2026-09-16,2,Recorded
+EVT-000554,LN-E04717,2026-09-14,Assistance request,Customer contact,INT-012481,Yes,2026-09-16,2,Enrolled
+EVT-000555,LN-E05009,2026-09-14,Bankruptcy notice,Mail notice,,Yes,2026-09-16,2,Recorded
+EVT-000556,LN-E00608,2026-09-15,Dispute,Collections contact,INT-012530,Yes,2026-09-16,1,Recorded
+EVT-000557,LN-E01093,2026-09-15,Assistance request,Collections contact,INT-012544,Yes,2026-09-16,1,Enrolled
+EVT-000558,LN-E02618,2026-09-15,Dispute,Customer contact,INT-012577,Yes,2026-09-17,2,Recorded
+EVT-000559,LN-E02697,2026-09-15,Assistance request,Customer contact,INT-012579,Yes,2026-09-17,2,Enrolled
+EVT-000560,LN-E02831,2026-09-15,Dispute,Collections contact,INT-012583,Yes,2026-09-17,2,Recorded
+EVT-000561,LN-E04327,2026-09-15,Assistance request,Collections contact,INT-012611,Yes,2026-09-17,2,Enrolled
+EVT-000562,LN-E04495,2026-09-15,Assistance request,Customer contact,INT-012616,Yes,2026-09-16,1,Not eligible
+EVT-000563,LN-E04708,2026-09-15,Assistance request,Collections contact,INT-012621,Yes,2026-09-16,1,Enrolled
+EVT-000564,LN-E05225,2026-09-15,Dispute,Customer contact,INT-012637,Yes,2026-09-16,1,Recorded
+EVT-000565,LN-000732,2026-09-15,Debt-management company,Mail notice,,Yes,2026-09-16,1,Recorded
+EVT-000566,LN-E01360,2026-09-16,Dispute,Customer contact,INT-012687,Yes,2026-09-18,2,Recorded
+EVT-000567,LN-E02233,2026-09-16,Dispute,Customer contact,INT-012704,Yes,2026-09-17,1,Recorded
+EVT-000568,LN-E02693,2026-09-16,Assistance request,Customer contact,INT-012713,Yes,2026-09-18,2,Enrolled
+EVT-000569,LN-E02765,2026-09-16,Dispute,Customer contact,INT-012716,Yes,2026-09-17,1,Recorded
+EVT-000570,LN-E04853,2026-09-16,Assistance request,Collections contact,INT-012748,Yes,2026-09-17,1,Not eligible
+EVT-000571,LN-E04931,2026-09-16,Assistance request,Customer contact,INT-012751,Yes,2026-09-18,2,Enrolled
+EVT-000572,LN-E02067,2026-09-17,Assistance request,Collections contact,INT-012823,Yes,2026-09-19,2,Enrolled
+EVT-000573,LN-E02153,2026-09-17,Assistance request,Collections contact,INT-012825,Yes,2026-09-18,1,Not eligible
+EVT-000574,LN-E02786,2026-09-17,Dispute,Collections contact,INT-012842,Yes,2026-09-19,2,Recorded
+EVT-000575,LN-E02929,2026-09-17,Assistance request,Customer contact,INT-012846,Yes,2026-09-18,1,Enrolled
+EVT-000576,LN-E04368,2026-09-17,Bankruptcy notice,Mail notice,,Yes,2026-09-18,1,Recorded
+EVT-000577,LN-E04807,2026-09-17,Assistance request,Collections contact,INT-012885,Yes,2026-09-18,1,Not eligible
+EVT-000578,LN-E05351,2026-09-17,Assistance request,Collections contact,INT-012901,Yes,2026-09-18,1,Not eligible
+EVT-000579,LN-000288,2026-09-17,Assistance request,Collections contact,INT-012911,Yes,2026-09-18,1,Enrolled
+EVT-000580,LN-E00098,2026-09-18,Assistance request,Collections contact,INT-012928,Yes,2026-09-20,2,Enrolled
+EVT-000581,LN-E00356,2026-09-18,Dispute,Customer contact,INT-012932,Yes,2026-09-19,1,Recorded
+EVT-000582,LN-E02499,2026-09-18,Dispute,Customer contact,INT-012979,Yes,2026-09-19,1,Recorded
+EVT-000583,LN-E02601,2026-09-18,Bankruptcy notice,Mail notice,,Yes,2026-09-19,1,Recorded
+EVT-000584,LN-E05492,2026-09-18,Assistance request,Customer contact,INT-013022,Yes,2026-09-19,1,Enrolled
+EVT-000585,LN-E00871,2026-09-19,Dispute,Customer contact,INT-013049,Yes,2026-09-21,2,Recorded
+EVT-000586,LN-E03965,2026-09-19,Assistance request,Customer contact,INT-013095,Yes,2026-09-20,1,Enrolled
+EVT-000587,LN-E05255,2026-09-19,Assistance request,Customer contact,INT-013121,Yes,2026-09-20,1,Enrolled
+EVT-000588,LN-000225,2026-09-19,Dispute,Customer contact,INT-013126,Yes,2026-09-21,2,Recorded
+EVT-000589,LN-000670,2026-09-19,Assistance request,Customer contact,INT-013136,Yes,2026-09-20,1,Not eligible
+EVT-000590,LN-E00662,2026-09-20,Assistance request,Customer contact,INT-013152,Yes,2026-09-21,1,Not eligible
+EVT-000591,LN-E01134,2026-09-21,Assistance request,Collections contact,INT-013260,Yes,2026-09-23,2,Not eligible
+EVT-000592,LN-E01953,2026-09-21,Assistance request,Collections contact,INT-013277,Yes,2026-09-21,0,Not eligible
+EVT-000593,LN-E02353,2026-09-21,Dispute,Collections contact,INT-013284,Yes,2026-09-23,2,Recorded
+EVT-000594,LN-E02857,2026-09-21,Dispute,Customer contact,INT-013293,Yes,2026-09-23,2,Recorded
+EVT-000595,LN-E03830,2026-09-21,Assistance request,Customer contact,INT-013309,Yes,2026-09-22,1,Enrolled
+EVT-000596,LN-E03873,2026-09-21,Assistance request,Collections contact,INT-013313,Yes,2026-09-23,2,Not eligible
+EVT-000597,LN-E04060,2026-09-21,Dispute,Customer contact,INT-013318,Yes,2026-09-22,1,Recorded
+EVT-000598,LN-E04391,2026-09-21,Assistance request,Collections contact,INT-013326,Yes,2026-09-22,1,Enrolled
+EVT-000599,LN-E02582,2026-09-22,Assistance request,Collections contact,INT-013435,Yes,2026-09-24,2,Enrolled
+EVT-000600,LN-E02612,2026-09-22,Assistance request,Collections contact,INT-013437,Yes,2026-09-24,2,Not eligible
+EVT-000601,LN-E03893,2026-09-22,Dispute,Customer contact,INT-013462,Yes,2026-09-24,2,Recorded
+EVT-000602,LN-E04805,2026-09-22,Assistance request,Collections contact,INT-013480,Yes,2026-09-24,2,Enrolled
+EVT-000603,LN-E05431,2026-09-22,Assistance request,Customer contact,INT-013496,Yes,2026-09-23,1,Enrolled
+EVT-000604,LN-E00113,2026-09-23,Assistance request,Collections contact,INT-013518,Yes,2026-09-24,1,Enrolled
+EVT-000605,LN-E01102,2026-09-23,Assistance request,Collections contact,INT-013539,Yes,2026-09-25,2,Enrolled
+EVT-000606,LN-E01180,2026-09-23,Assistance request,Customer contact,INT-013541,Yes,2026-09-25,2,Enrolled
+EVT-000607,LN-E02460,2026-09-23,Assistance request,Customer contact,INT-013561,Yes,2026-09-26,3,Enrolled
+EVT-000608,LN-E03116,2026-09-23,Assistance request,Collections contact,INT-013571,Yes,2026-09-24,1,Not eligible
+EVT-000609,LN-E03451,2026-09-23,Dispute,Customer contact,INT-013574,Yes,2026-09-24,1,Recorded
+EVT-000610,LN-E04915,2026-09-23,Assistance request,Customer contact,INT-013603,Yes,2026-09-24,1,Enrolled
+EVT-000611,LN-E00341,2026-09-24,Assistance request,Collections contact,INT-013654,Yes,2026-09-25,1,Enrolled
+EVT-000612,LN-E03068,2026-09-24,Assistance request,Customer contact,INT-013695,Yes,2026-09-24,0,Enrolled
+EVT-000613,LN-E03923,2026-09-24,Assistance request,Customer contact,INT-013713,Yes,2026-09-27,3,Enrolled
+EVT-000614,LN-E04982,2026-09-24,Bankruptcy notice,Mail notice,,Yes,2026-09-26,2,Recorded
+EVT-000615,LN-000931,2026-09-24,Assistance request,Customer contact,INT-013758,Yes,2026-09-24,0,Enrolled
+EVT-000616,LN-E00382,2026-09-25,Debt-management company,Mail notice,,Yes,2026-09-26,1,Recorded
+EVT-000617,LN-E00724,2026-09-25,Dispute,Collections contact,INT-013775,Yes,2026-09-27,2,Recorded
+EVT-000618,LN-E04927,2026-09-25,Assistance request,Customer contact,INT-013849,Yes,2026-09-28,3,Not eligible
+EVT-000619,LN-000133,2026-09-25,Dispute,Customer contact,INT-013861,Yes,2026-09-27,2,Recorded
+EVT-000620,LN-000259,2026-09-25,Debt-management company,Mail notice,,Yes,2026-09-26,1,Recorded
+EVT-000621,LN-E00023,2026-09-26,Assistance request,Customer contact,INT-013883,Yes,2026-09-28,2,Not eligible
+EVT-000622,LN-E03537,2026-09-27,Assistance request,Customer contact,INT-014013,Yes,2026-09-28,1,Enrolled
+EVT-000623,LN-001160,2026-09-27,Deceased notification,Mail notice,,Yes,2026-09-27,0,Recorded
+EVT-000624,LN-E00049,2026-09-28,Assistance request,Customer contact,INT-014070,Yes,2026-09-29,1,Enrolled
+EVT-000625,LN-E00204,2026-09-28,Dispute,Customer contact,INT-014073,Yes,2026-09-29,1,Recorded
+EVT-000626,LN-E02762,2026-09-28,Dispute,Collections contact,INT-014119,Yes,2026-09-29,1,Recorded
+EVT-000627,LN-E02999,2026-09-28,Dispute,Collections contact,INT-014123,Yes,2026-10-01,3,Recorded
+EVT-000628,LN-E03479,2026-09-28,Assistance request,Customer contact,INT-014137,Yes,2026-09-30,2,Not eligible
+EVT-000629,LN-E03521,2026-09-28,Assistance request,Collections contact,INT-014138,Yes,2026-09-29,1,Enrolled
+EVT-000630,LN-E04274,2026-09-28,Dispute,Customer contact,INT-014154,Yes,2026-09-30,2,Recorded
+EVT-000631,LN-E00023,2026-09-29,Assistance request,Collections contact,INT-014207,Yes,2026-09-30,1,Enrolled
+EVT-000632,LN-E00261,2026-09-29,Dispute,Customer contact,INT-014212,Yes,2026-09-29,0,Recorded
+EVT-000633,LN-E00680,2026-09-29,Dispute,Collections contact,INT-014219,Yes,2026-10-02,3,Recorded
+EVT-000634,LN-E03670,2026-09-29,Assistance request,Collections contact,INT-014274,Yes,2026-09-30,1,Enrolled
+EVT-000635,LN-E04182,2026-09-29,Assistance request,Collections contact,INT-014285,Yes,2026-09-30,1,Enrolled
+EVT-000636,LN-E05165,2026-09-29,Assistance request,Collections contact,INT-014299,Yes,2026-09-30,1,Enrolled
+EVT-000637,LN-E01404,2026-09-30,Assistance request,Collections contact,INT-014352,Yes,2026-10-02,2,Enrolled
+EVT-000638,LN-E01625,2026-09-30,Assistance request,Collections contact,INT-014354,Yes,2026-10-01,1,Not eligible
+EVT-000639,LN-E01877,2026-09-30,Assistance request,Collections contact,INT-014362,Yes,2026-10-02,2,Enrolled
+EVT-000640,LN-E02460,2026-09-30,Assistance request,Customer contact,INT-014369,Yes,2026-10-01,1,Enrolled
+EVT-000641,LN-E02553,2026-09-30,Assistance request,Collections contact,INT-014370,Yes,2026-10-02,2,Enrolled
+EVT-000642,LN-E03057,2026-09-30,Dispute,Collections contact,INT-014382,Yes,2026-10-02,2,Recorded
+EVT-000643,LN-E03639,2026-09-30,Assistance request,Customer contact,INT-014393,Yes,2026-10-01,1,Enrolled
+EVT-000644,LN-000517,2026-09-30,Assistance request,Collections contact,INT-014437,Yes,2026-10-01,1,Enrolled
+EVT-000645,LN-E00902,2026-10-01,Assistance request,Customer contact,INT-014472,Yes,2026-10-02,1,Enrolled
+EVT-000646,LN-E02333,2026-10-01,Dispute,Collections contact,INT-014491,Yes,2026-10-02,1,Recorded
+EVT-000647,LN-E02471,2026-10-01,Assistance request,Customer contact,INT-014492,Yes,2026-10-02,1,Enrolled
+EVT-000648,LN-E03182,2026-10-01,Assistance request,Customer contact,INT-014507,Yes,2026-10-03,2,Enrolled
+EVT-000649,LN-E04270,2026-10-01,Assistance request,Customer contact,INT-014527,Yes,2026-10-03,2,Enrolled
+EVT-000650,LN-E05486,2026-10-01,Bankruptcy notice,Mail notice,,Yes,2026-10-02,1,Recorded
+EVT-000651,LN-000380,2026-10-01,Assistance request,Collections contact,INT-014570,Yes,2026-10-02,1,Enrolled
+EVT-000652,LN-000483,2026-10-01,Dispute,Collections contact,INT-014574,Yes,2026-10-02,1,Recorded
+EVT-000653,LN-E00436,2026-10-02,Dispute,Collections contact,INT-014592,Yes,2026-10-05,3,Recorded
+EVT-000654,LN-E00638,2026-10-02,Assistance request,Customer contact,INT-014595,Yes,2026-10-03,1,Enrolled
+EVT-000655,LN-E01480,2026-10-02,Dispute,Customer contact,INT-014612,Yes,2026-10-04,2,Recorded
+EVT-000656,LN-E01970,2026-10-02,Assistance request,Collections contact,INT-014627,Yes,2026-10-03,1,Enrolled
+EVT-000657,LN-E02612,2026-10-02,Assistance request,Collections contact,INT-014640,Yes,2026-10-02,0,Not eligible
+EVT-000658,LN-E03757,2026-10-02,Assistance request,Collections contact,INT-014664,Yes,2026-10-05,3,Enrolled
+EVT-000659,LN-000890,2026-10-02,Dispute,Customer contact,INT-014718,Yes,2026-10-04,2,Recorded
+EVT-000660,LN-001031,2026-10-02,Dispute,Customer contact,INT-014722,Yes,2026-10-03,1,Recorded
+EVT-000661,LN-E00616,2026-10-03,Assistance request,Customer contact,INT-014734,Yes,2026-10-04,1,Not eligible
+EVT-000662,LN-E02349,2026-10-04,Assistance request,Customer contact,INT-014874,Yes,2026-10-04,0,Not eligible
+EVT-000663,LN-E04546,2026-10-04,Debt-management company,Mail notice,,Yes,2026-10-05,1,Recorded
+EVT-000664,LN-E04938,2026-10-04,Assistance request,Customer contact,INT-014916,Yes,2026-10-05,1,Not eligible
+EVT-000665,LN-000254,2026-10-04,Debt-management company,Mail notice,,Yes,2026-10-06,2,Recorded
+EVT-000666,LN-000890,2026-10-04,Dispute,Customer contact,INT-014940,Yes,2026-10-07,3,Recorded
+EVT-000667,LN-E00966,2026-10-05,Dispute,Collections contact,INT-014961,Yes,2026-10-05,0,Recorded
+EVT-000668,LN-E00966,2026-10-05,Dispute,Customer contact,INT-014962,Yes,2026-10-06,1,Recorded
+EVT-000669,LN-E01306,2026-10-05,Dispute,Collections contact,INT-014968,Yes,2026-10-07,2,Recorded
+EVT-000670,LN-000482,2026-10-05,Deceased notification,Mail notice,,Yes,2026-10-07,2,Recorded
+EVT-000671,LN-E02092,2026-10-06,Assistance request,Customer contact,INT-015121,Yes,2026-10-06,0,Enrolled
+EVT-000672,LN-E04964,2026-10-06,Dispute,Collections contact,INT-015177,Yes,2026-10-08,2,Recorded
+EVT-000673,LN-000092,2026-10-06,Assistance request,Collections contact,INT-015193,Yes,2026-10-07,1,Enrolled
+EVT-000674,LN-000506,2026-10-06,Assistance request,Customer contact,INT-015200,Yes,2026-10-07,1,Enrolled
+EVT-000675,LN-000926,2026-10-06,Dispute,Customer contact,INT-015205,Yes,2026-10-08,2,Recorded
+EVT-000676,LN-001036,2026-10-06,Assistance request,Customer contact,INT-015207,Yes,2026-10-07,1,Enrolled
+EVT-000677,LN-E00605,2026-10-07,Dispute,Customer contact,INT-015220,Yes,2026-10-08,1,Recorded
+EVT-000678,LN-E01789,2026-10-07,Bankruptcy notice,Mail notice,,Yes,2026-10-08,1,Recorded
+EVT-000679,LN-E02529,2026-10-07,Assistance request,Customer contact,INT-015263,Yes,2026-10-08,1,Enrolled
+EVT-000680,LN-E03159,2026-10-07,Dispute,Collections contact,INT-015279,Yes,2026-10-08,1,Recorded
+EVT-000681,LN-E03650,2026-10-07,Dispute,Collections contact,INT-015289,Yes,2026-10-08,1,Recorded
+EVT-000682,LN-E03919,2026-10-07,Dispute,Collections contact,INT-015298,Yes,2026-10-09,2,Recorded
+EVT-000683,LN-E04560,2026-10-07,Assistance request,Collections contact,INT-015312,Yes,2026-10-08,1,Enrolled
+EVT-000684,LN-E04863,2026-10-07,Assistance request,Customer contact,INT-015317,Yes,2026-10-09,2,Enrolled
+EVT-000685,LN-E05029,2026-10-07,Assistance request,Customer contact,INT-015323,Yes,2026-10-10,3,Enrolled
+EVT-000686,LN-E05479,2026-10-07,Debt-management company,Mail notice,,Yes,2026-10-08,1,Recorded
+EVT-000687,LN-000102,2026-10-07,Assistance request,Collections contact,INT-015339,Yes,2026-10-08,1,Enrolled
+EVT-000688,LN-000148,2026-10-07,Assistance request,Customer contact,INT-015340,Yes,2026-10-07,0,Enrolled
+EVT-000689,LN-000557,2026-10-07,Assistance request,Customer contact,INT-015351,Yes,2026-10-08,1,Enrolled
+EVT-000690,LN-000570,2026-10-07,Assistance request,Customer contact,INT-015352,Yes,2026-10-08,1,Not eligible
+EVT-000691,LN-E02186,2026-10-08,Dispute,Customer contact,INT-015416,Yes,2026-10-10,2,Recorded
+EVT-000692,LN-E03027,2026-10-08,Bankruptcy notice,Mail notice,,Yes,2026-10-09,1,Recorded
+EVT-000693,LN-E03060,2026-10-08,Assistance request,Collections contact,INT-015433,Yes,2026-10-10,2,Not eligible
+EVT-000694,LN-E03522,2026-10-08,Assistance request,Collections contact,INT-015446,Yes,2026-10-10,2,Not eligible
+EVT-000695,LN-000348,2026-10-08,Assistance request,Collections contact,INT-015486,Yes,2026-10-09,1,Enrolled
+EVT-000696,LN-000479,2026-10-08,Assistance request,Collections contact,INT-015489,Yes,2026-10-09,1,Enrolled
+EVT-000697,LN-E01589,2026-10-09,Dispute,Customer contact,INT-015543,Yes,2026-10-10,1,Recorded
+EVT-000698,LN-E02804,2026-10-09,Debt-management company,Mail notice,,Yes,2026-10-10,1,Recorded
+EVT-000699,LN-E02823,2026-10-09,Assistance request,Customer contact,INT-015567,Yes,2026-10-11,2,Not eligible
+EVT-000700,LN-E03516,2026-10-09,Assistance request,Collections contact,INT-015582,Yes,2026-10-10,1,Enrolled
+EVT-000701,LN-E03710,2026-10-09,Assistance request,Collections contact,INT-015588,Yes,2026-10-09,0,Enrolled
+EVT-000702,LN-000821,2026-10-09,Debt-management company,Mail notice,,Yes,2026-10-12,3,Recorded
+EVT-000703,LN-E03436,2026-10-10,Bankruptcy notice,Mail notice,,Yes,2026-10-11,1,Recorded
+EVT-000704,LN-E00235,2026-10-11,Dispute,Customer contact,INT-015745,Yes,2026-10-13,2,Recorded
+EVT-000705,LN-E00948,2026-10-11,Assistance request,Customer contact,INT-015754,Yes,2026-10-12,1,Not eligible
+EVT-000706,LN-E03121,2026-10-11,Assistance request,Customer contact,INT-015786,Yes,2026-10-12,1,Enrolled
+EVT-000707,LN-E03739,2026-10-11,Dispute,Customer contact,INT-015798,Yes,2026-10-12,1,Recorded
+EVT-000708,LN-E00180,2026-10-12,Assistance request,Collections contact,INT-015843,Yes,2026-10-15,3,Enrolled
+EVT-000709,LN-E02332,2026-10-12,Debt-management company,Mail notice,,Yes,2026-10-12,0,Recorded
+EVT-000710,LN-E03548,2026-10-12,Assistance request,Collections contact,INT-015909,Yes,2026-10-14,2,Not eligible
+EVT-000711,LN-000503,2026-10-12,Assistance request,Collections contact,INT-015952,Yes,2026-10-12,0,Enrolled
+EVT-000712,LN-E00728,2026-10-13,Dispute,Customer contact,INT-015988,Yes,2026-10-14,1,Recorded
+EVT-000713,LN-E00925,2026-10-13,Assistance request,Collections contact,INT-015991,Yes,2026-10-14,1,Not eligible
+EVT-000714,LN-E01732,2026-10-13,Assistance request,Customer contact,INT-016010,Yes,2026-10-14,1,Enrolled
+EVT-000715,LN-E02148,2026-10-13,Assistance request,Customer contact,INT-016017,Yes,2026-10-14,1,Not eligible
+EVT-000716,LN-E02153,2026-10-13,Assistance request,Collections contact,INT-016018,Yes,2026-10-14,1,Not eligible
+EVT-000717,LN-E02586,2026-10-13,Assistance request,Collections contact,INT-016024,Yes,2026-10-15,2,Not eligible
+EVT-000718,LN-000687,2026-10-13,Assistance request,Customer contact,INT-016085,Yes,2026-10-14,1,Enrolled
+EVT-000719,LN-000976,2026-10-13,Assistance request,Customer contact,INT-016092,Yes,2026-10-14,1,Enrolled
+EVT-000720,LN-E01328,2026-10-14,Dispute,Customer contact,INT-016118,Yes,2026-10-15,1,Recorded
+EVT-000721,LN-E01462,2026-10-14,Assistance request,Collections contact,INT-016121,Yes,2026-10-14,0,Enrolled
+EVT-000722,LN-E01624,2026-10-14,Assistance request,Customer contact,INT-016127,Yes,2026-10-17,3,Not eligible
+EVT-000723,LN-E02541,2026-10-14,Dispute,Customer contact,INT-016146,Yes,2026-10-16,2,Recorded
+EVT-000724,LN-E02662,2026-10-14,Assistance request,Customer contact,INT-016147,Yes,2026-10-15,1,Not eligible
+EVT-000725,LN-000536,2026-10-14,Assistance request,Collections contact,INT-016222,Yes,2026-10-15,1,Not eligible
+EVT-000726,LN-E02195,2026-10-15,Bankruptcy notice,Mail notice,,Yes,2026-10-16,1,Recorded
+EVT-000727,LN-E02788,2026-10-15,Debt-management company,Mail notice,,Yes,2026-10-17,2,Recorded
+EVT-000728,LN-E03166,2026-10-15,Dispute,Customer contact,INT-016297,Yes,2026-10-18,3,Recorded
+EVT-000729,LN-E03787,2026-10-15,Dispute,Collections contact,INT-016309,Yes,2026-10-17,2,Recorded
+EVT-000730,LN-E05029,2026-10-15,Dispute,Customer contact,INT-016334,Yes,2026-10-16,1,Recorded
+EVT-000731,LN-000310,2026-10-15,Assistance request,Customer contact,INT-016347,Yes,2026-10-16,1,Not eligible
+EVT-000732,LN-E02146,2026-10-16,Dispute,Collections contact,INT-016404,Yes,2026-10-17,1,Recorded
+EVT-000733,LN-E02280,2026-10-16,Dispute,Customer contact,INT-016409,Yes,2026-10-17,1,Recorded
+EVT-000734,LN-E02386,2026-10-16,Dispute,Customer contact,INT-016414,Yes,2026-10-18,2,Recorded
+EVT-000735,LN-E02586,2026-10-16,Assistance request,Collections contact,INT-016418,Yes,2026-10-18,2,Not eligible
+EVT-000736,LN-E03772,2026-10-16,Assistance request,Collections contact,INT-016441,Yes,2026-10-17,1,Enrolled
+EVT-000737,LN-E03900,2026-10-16,Assistance request,Collections contact,INT-016447,Yes,2026-10-16,0,Not eligible
+EVT-000738,LN-E04849,2026-10-16,Dispute,Customer contact,INT-016471,Yes,2026-10-18,2,Recorded
+EVT-000739,LN-E04062,2026-10-17,Assistance request,Customer contact,INT-016571,Yes,2026-10-18,1,Enrolled
+EVT-000740,LN-E05261,2026-10-17,Assistance request,Customer contact,INT-016599,Yes,2026-10-18,1,Not eligible
+EVT-000741,LN-E01923,2026-10-18,Debt-management company,Mail notice,,Yes,2026-10-19,1,Recorded
+EVT-000742,LN-E04087,2026-10-18,Assistance request,Customer contact,INT-016684,Yes,2026-10-20,2,Enrolled
+EVT-000743,LN-E05447,2026-10-18,Dispute,Customer contact,INT-016713,Yes,2026-10-20,2,Recorded
+EVT-000744,LN-E05498,2026-10-18,Dispute,Customer contact,INT-016715,Yes,2026-10-19,1,Recorded
+EVT-000745,LN-000940,2026-10-18,Dispute,Customer contact,INT-016730,Yes,2026-10-19,1,Recorded
+EVT-000746,LN-001029,2026-10-18,Dispute,Customer contact,INT-016731,Yes,2026-10-19,1,Recorded
+EVT-000747,LN-E01604,2026-10-19,Dispute,Customer contact,INT-016770,Yes,2026-10-21,2,Recorded
+EVT-000748,LN-E01951,2026-10-19,Assistance request,Customer contact,INT-016773,Yes,2026-10-20,1,Enrolled
+EVT-000749,LN-E02788,2026-10-19,Assistance request,Collections contact,INT-016786,Yes,2026-10-20,1,Not eligible
+EVT-000750,LN-E03667,2026-10-19,Bankruptcy notice,Mail notice,,Yes,2026-10-21,2,Recorded
+EVT-000751,LN-E04332,2026-10-19,Assistance request,Collections contact,INT-016813,Yes,2026-10-21,2,Enrolled
+EVT-000752,LN-E04357,2026-10-19,Dispute,Customer contact,INT-016814,Yes,2026-10-21,2,Recorded
+EVT-000753,LN-E04698,2026-10-19,Assistance request,Customer contact,INT-016821,Yes,2026-10-22,3,Not eligible
+EVT-000754,LN-E04849,2026-10-19,Dispute,Customer contact,INT-016825,Yes,2026-10-21,2,Recorded
+EVT-000755,LN-E05045,2026-10-19,Assistance request,Customer contact,INT-016829,Yes,2026-10-20,1,Enrolled
+EVT-000756,LN-000715,2026-10-19,Assistance request,Customer contact,INT-016855,Yes,2026-10-20,1,Enrolled
+EVT-000757,LN-E00595,2026-10-20,Dispute,Customer contact,INT-016873,Yes,2026-10-21,1,Recorded
+EVT-000758,LN-E01988,2026-10-20,Assistance request,Customer contact,INT-016903,Yes,2026-10-21,1,Enrolled
+EVT-000759,LN-E02002,2026-10-20,Assistance request,Collections contact,INT-016904,Yes,2026-10-22,2,Not eligible
+EVT-000760,LN-E02411,2026-10-20,Debt-management company,Mail notice,,Yes,2026-10-20,0,Recorded
+EVT-000761,LN-E05005,2026-10-20,Assistance request,Collections contact,INT-016974,Yes,2026-10-22,2,Enrolled
+EVT-000762,LN-E01420,2026-10-21,Assistance request,Collections contact,INT-017042,Yes,2026-10-23,2,Enrolled
+EVT-000763,LN-E01431,2026-10-21,Dispute,Collections contact,INT-017043,Yes,2026-10-22,1,Recorded
+EVT-000764,LN-E02080,2026-10-21,Dispute,Customer contact,INT-017055,Yes,2026-10-23,2,Recorded
+EVT-000765,LN-E02656,2026-10-21,Assistance request,Collections contact,INT-017065,Yes,2026-10-22,1,Enrolled
+EVT-000766,LN-E03837,2026-10-21,Bankruptcy notice,Mail notice,,Yes,2026-10-23,2,Recorded
+EVT-000767,LN-E05085,2026-10-21,Assistance request,Customer contact,INT-017103,Yes,2026-10-22,1,Not eligible
+EVT-000768,LN-E05428,2026-10-21,Assistance request,Collections contact,INT-017116,Yes,2026-10-23,2,Enrolled
+EVT-000769,LN-000888,2026-10-21,Dispute,Customer contact,INT-017137,Yes,2026-10-23,2,Recorded
+EVT-000770,LN-000951,2026-10-21,Dispute,Customer contact,INT-017141,Yes,2026-10-22,1,Recorded
+EVT-000771,LN-000971,2026-10-21,Bankruptcy notice,Mail notice,,Yes,2026-10-23,2,Recorded
+EVT-000772,LN-E02690,2026-10-22,Assistance request,Collections contact,INT-017188,Yes,2026-10-23,1,Enrolled
+EVT-000773,LN-E02766,2026-10-22,Assistance request,Customer contact,INT-017189,Yes,2026-10-24,2,Not eligible
+EVT-000774,LN-E03235,2026-10-22,Dispute,Customer contact,INT-017201,Yes,2026-10-23,1,Recorded
+EVT-000775,LN-E03301,2026-10-22,Dispute,Collections contact,INT-017203,Yes,2026-10-23,1,Recorded
+EVT-000776,LN-E03345,2026-10-22,Dispute,Customer contact,INT-017204,Yes,2026-10-23,1,Recorded
+EVT-000777,LN-E03522,2026-10-22,Dispute,Collections contact,INT-017208,Yes,2026-10-23,1,Recorded
+EVT-000778,LN-000332,2026-10-22,Dispute,Collections contact,INT-017253,Yes,2026-10-23,1,Recorded
+EVT-000779,LN-001339,2026-10-22,Assistance request,Customer contact,INT-017275,Yes,2026-10-23,1,Enrolled
+EVT-000780,LN-E00708,2026-10-23,Assistance request,Collections contact,INT-017296,Yes,2026-10-25,2,Enrolled
+EVT-000781,LN-000171,2026-10-23,Dispute,Customer contact,INT-017381,Yes,2026-10-24,1,Recorded
+EVT-000782,LN-E01298,2026-10-24,Assistance request,Customer contact,INT-017415,Yes,2026-10-24,0,Enrolled
+EVT-000783,LN-E01954,2026-10-24,Debt-management company,Mail notice,,Yes,2026-10-25,1,Recorded
+EVT-000784,LN-E04838,2026-10-24,Assistance request,Customer contact,INT-017454,Yes,2026-10-25,1,Enrolled
+EVT-000785,LN-000882,2026-10-24,Assistance request,Customer contact,INT-017476,Yes,2026-10-26,2,Enrolled
+EVT-000786,LN-E00838,2026-10-25,Assistance request,Customer contact,INT-017504,Yes,2026-10-26,1,Enrolled
+EVT-000787,LN-E01695,2026-10-25,Assistance request,Customer contact,INT-017518,Yes,2026-10-26,1,Enrolled
+EVT-000788,LN-E04040,2026-10-25,Dispute,Customer contact,INT-017552,Yes,2026-10-26,1,Recorded
+EVT-000789,LN-E04924,2026-10-25,Debt-management company,Mail notice,,Yes,2026-10-25,0,Recorded
+EVT-000790,LN-E04982,2026-10-25,Dispute,Customer contact,INT-017567,Yes,2026-10-27,2,Recorded
+EVT-000791,LN-E05174,2026-10-25,Dispute,Customer contact,INT-017569,Yes,2026-10-26,1,Recorded
+EVT-000792,LN-000427,2026-10-25,Debt-management company,Mail notice,,Yes,2026-10-26,1,Recorded
+EVT-000793,LN-E00285,2026-10-26,Assistance request,Collections contact,INT-017591,Yes,2026-10-30,4,Enrolled
+EVT-000794,LN-E00566,2026-10-26,Assistance request,Collections contact,INT-017594,Yes,2026-10-29,3,Enrolled
+EVT-000795,LN-E01237,2026-10-26,Dispute,Customer contact,INT-017609,Yes,2026-10-28,2,Recorded
+EVT-000796,LN-E01270,2026-10-26,Dispute,Customer contact,INT-017610,Yes,2026-10-27,1,Recorded
+EVT-000797,LN-E02204,2026-10-26,Dispute,Collections contact,INT-017625,Yes,2026-10-28,2,Recorded
+EVT-000798,LN-E02665,2026-10-26,Dispute,Customer contact,INT-017633,Yes,2026-10-27,1,Recorded
+EVT-000799,LN-E03301,2026-10-26,Assistance request,Collections contact,INT-017651,Yes,2026-11-01,6,Enrolled
+EVT-000800,LN-E04887,2026-10-26,Bankruptcy notice,Mail notice,,Yes,2026-10-28,2,Recorded
+EVT-000801,LN-000476,2026-10-26,Assistance request,Collections contact,INT-017705,Yes,2026-10-31,5,Enrolled
+EVT-000802,LN-E00348,2026-10-27,Assistance request,Collections contact,INT-017732,Yes,2026-10-31,4,Enrolled
+EVT-000803,LN-E00966,2026-10-27,Assistance request,Collections contact,INT-017739,Yes,2026-10-30,3,Enrolled
+EVT-000804,LN-E01199,2026-10-27,Assistance request,Collections contact,INT-017746,Yes,2026-10-30,3,Enrolled
+EVT-000805,LN-E01305,2026-10-27,Assistance request,Collections contact,INT-017754,Yes,2026-10-31,4,Not eligible
+EVT-000806,LN-E01357,2026-10-27,Assistance request,Collections contact,INT-017756,Yes,2026-11-02,6,Enrolled
+EVT-000807,LN-E01480,2026-10-27,Assistance request,Collections contact,INT-017757,Yes,2026-11-01,5,Not eligible
+EVT-000808,LN-E02502,2026-10-27,Debt-management company,Mail notice,,Yes,2026-10-29,2,Recorded
+EVT-000809,LN-E03501,2026-10-27,Dispute,Customer contact,INT-017813,Yes,2026-10-29,2,Recorded
+EVT-000810,LN-E03522,2026-10-27,Assistance request,Collections contact,INT-017817,Yes,2026-11-02,6,Enrolled
+EVT-000811,LN-E05381,2026-10-27,Dispute,Collections contact,INT-017846,Yes,2026-10-28,1,Recorded
+EVT-000812,LN-000454,2026-10-27,Assistance request,Collections contact,INT-017855,Yes,2026-10-30,3,Enrolled
+EVT-000813,LN-000476,2026-10-27,Assistance request,Collections contact,INT-017856,Yes,2026-10-31,4,Enrolled
+EVT-000814,LN-E03221,2026-10-28,Dispute,Customer contact,INT-017932,Yes,2026-10-29,1,Recorded
+EVT-000815,LN-E03730,2026-10-28,Assistance request,Customer contact,INT-017941,Yes,2026-11-02,5,Enrolled
+EVT-000816,LN-E05275,2026-10-28,Assistance request,Collections contact,INT-017967,Yes,2026-11-03,6,Enrolled
+EVT-000817,LN-000203,2026-10-28,Assistance request,Collections contact,INT-017976,Yes,2026-10-30,2,Enrolled
+EVT-000818,LN-E00334,2026-10-29,Assistance request,Collections contact,INT-018005,Yes,2026-11-04,6,Enrolled
+EVT-000819,LN-E01357,2026-10-29,Assistance request,Collections contact,INT-018021,Yes,2026-11-03,5,Not eligible
+EVT-000820,LN-E01661,2026-10-29,Assistance request,Customer contact,INT-018024,Yes,2026-11-02,4,Not eligible
+EVT-000821,LN-E02045,2026-10-29,Assistance request,Collections contact,INT-018030,Yes,2026-11-03,5,Not eligible
+EVT-000822,LN-E02951,2026-10-29,Assistance request,Collections contact,INT-018043,Yes,2026-11-02,4,Not eligible
+EVT-000823,LN-E04038,2026-10-29,Assistance request,Collections contact,INT-018060,Yes,2026-11-04,6,Enrolled
+EVT-000824,LN-E04538,2026-10-29,Assistance request,Collections contact,INT-018069,Yes,2026-11-02,4,Not eligible
+EVT-000825,LN-E00009,2026-10-30,Dispute,Collections contact,INT-018106,Yes,2026-11-01,2,Recorded
+EVT-000826,LN-E00359,2026-10-30,Assistance request,Collections contact,INT-018113,Yes,2026-11-03,4,Enrolled
+EVT-000827,LN-E01199,2026-10-30,Assistance request,Collections contact,INT-018130,Yes,2026-11-03,4,Enrolled
+EVT-000828,LN-E01306,2026-10-30,Assistance request,Collections contact,INT-018133,Yes,2026-11-06,7,Not eligible
+EVT-000829,LN-E03542,2026-10-30,Assistance request,Customer contact,INT-018170,Yes,2026-11-03,4,Enrolled
+EVT-000830,LN-000673,2026-10-30,Dispute,Collections contact,INT-018219,Yes,2026-11-01,2,Recorded
+EVT-000831,LN-000875,2026-10-30,Dispute,Customer contact,INT-018224,Yes,2026-11-01,2,Recorded
+EVT-000832,LN-E02092,2026-10-31,Bankruptcy notice,Mail notice,,Yes,2026-11-01,1,Recorded
+EVT-000833,LN-E05083,2026-10-31,Assistance request,Customer contact,INT-018299,Yes,2026-11-08,8,Enrolled
+EVT-000834,LN-000542,2026-10-31,Assistance request,Customer contact,INT-018315,Yes,2026-11-02,2,Enrolled
+EVT-000835,LN-000108,2026-11-01,Assistance request,Customer contact,INT-018418,Yes,2026-11-06,5,Not eligible
+EVT-000836,LN-E00126,2026-11-02,Assistance request,Collections contact,INT-018444,Yes,2026-11-09,7,Not eligible
+EVT-000837,LN-E01549,2026-11-02,Assistance request,Customer contact,INT-018475,Yes,2026-11-06,4,Enrolled
+EVT-000838,LN-E02438,2026-11-02,Dispute,Customer contact,INT-018492,Yes,2026-11-03,1,Recorded
+EVT-000839,LN-E02513,2026-11-02,Dispute,Customer contact,INT-018496,Yes,2026-11-03,1,Recorded
+EVT-000840,LN-E02881,2026-11-02,Assistance request,Collections contact,INT-018501,Yes,2026-11-06,4,Not eligible
+EVT-000841,LN-E03744,2026-11-02,Assistance request,Collections contact,INT-018518,Yes,2026-11-05,3,Enrolled
+EVT-000842,LN-E03954,2026-11-02,Dispute,Customer contact,INT-018521,Yes,2026-11-02,0,Recorded
+EVT-000843,LN-E04964,2026-11-02,Assistance request,Collections contact,INT-018533,Yes,2026-11-08,6,Not eligible
+EVT-000844,LN-000256,2026-11-02,Bankruptcy notice,Mail notice,,Yes,2026-11-03,1,Recorded
+EVT-000845,LN-000379,2026-11-02,Assistance request,Collections contact,INT-018551,Yes,2026-11-09,7,Enrolled
+EVT-000846,LN-E00480,2026-11-03,Assistance request,Collections contact,INT-018578,Yes,2026-11-07,4,Not eligible
+EVT-000847,LN-E00841,2026-11-03,Assistance request,Customer contact,INT-018583,Yes,2026-11-07,4,Enrolled
+EVT-000848,LN-E01208,2026-11-03,Assistance request,Collections contact,INT-018591,Yes,2026-11-07,4,Enrolled
+EVT-000849,LN-E01986,2026-11-03,Assistance request,Customer contact,INT-018605,Yes,2026-11-06,3,Enrolled
+EVT-000850,LN-E03420,2026-11-03,Assistance request,Collections contact,INT-018631,Yes,2026-11-08,5,Enrolled
+EVT-000851,LN-E03954,2026-11-03,Dispute,Customer contact,INT-018642,Yes,2026-11-04,1,Recorded
+EVT-000852,LN-E04367,2026-11-03,Bankruptcy notice,Mail notice,,Yes,2026-11-05,2,Recorded
+EVT-000853,LN-E04481,2026-11-03,Assistance request,Collections contact,INT-018651,Yes,2026-11-07,4,Enrolled
+EVT-000854,LN-E05058,2026-11-03,Assistance request,Collections contact,INT-018658,Yes,2026-11-06,3,Enrolled
+EVT-000855,LN-E05133,2026-11-03,Assistance request,Collections contact,INT-018662,Yes,2026-11-07,4,Not eligible
+EVT-000856,LN-E05500,2026-11-03,Assistance request,Collections contact,INT-018670,Yes,2026-11-10,7,Enrolled
+EVT-000857,LN-000766,2026-11-03,Assistance request,Collections contact,INT-018686,Yes,2026-11-09,6,Enrolled
+EVT-000858,LN-E02964,2026-11-04,Assistance request,Collections contact,INT-018761,Yes,2026-11-09,5,Not eligible
+EVT-000859,LN-E03142,2026-11-04,Dispute,Customer contact,INT-018765,Yes,2026-11-05,1,Recorded
+EVT-000860,LN-000090,2026-11-04,Assistance request,Collections contact,INT-018802,Yes,2026-11-08,4,Enrolled
+EVT-000861,LN-000226,2026-11-04,Dispute,Customer contact,INT-018806,Yes,2026-11-05,1,Recorded
+EVT-000862,LN-000251,2026-11-04,Assistance request,Collections contact,INT-018807,Yes,2026-11-07,3,Enrolled
+EVT-000863,LN-000563,2026-11-04,Dispute,Collections contact,INT-018815,Yes,2026-11-06,2,Recorded
+EVT-000864,LN-E00126,2026-11-05,Assistance request,Collections contact,INT-018843,Yes,2026-11-10,5,Enrolled
+EVT-000865,LN-E00389,2026-11-05,Assistance request,Collections contact,INT-018851,Yes,2026-11-08,3,Enrolled
+EVT-000866,LN-E00760,2026-11-05,Assistance request,Collections contact,INT-018859,Yes,2026-11-12,7,Not eligible
+EVT-000867,LN-E01307,2026-11-05,Assistance request,Collections contact,INT-018875,Yes,2026-11-09,4,Enrolled
+EVT-000868,LN-E01958,2026-11-05,Dispute,Customer contact,INT-018890,Yes,2026-11-07,2,Recorded
+EVT-000869,LN-E02636,2026-11-05,Assistance request,Collections contact,INT-018900,Yes,2026-11-11,6,Enrolled
+EVT-000870,LN-E03900,2026-11-05,Assistance request,Collections contact,INT-018927,Yes,2026-11-12,7,Enrolled
+EVT-000871,LN-E04622,2026-11-05,Assistance request,Collections contact,INT-018937,Yes,2026-11-11,6,Enrolled
+EVT-000872,LN-E04673,2026-11-05,Dispute,Customer contact,INT-018938,Yes,2026-11-06,1,Recorded
+EVT-000873,LN-E04815,2026-11-05,Debt-management company,Mail notice,,Yes,2026-11-05,0,Recorded
+EVT-000874,LN-E05177,2026-11-05,Bankruptcy notice,Mail notice,,Yes,2026-11-06,1,Recorded
+EVT-000875,LN-000406,2026-11-05,Dispute,Collections contact,INT-018963,Yes,2026-11-06,1,Recorded
+EVT-000876,LN-000485,2026-11-05,Debt-management company,Mail notice,,Yes,2026-11-06,1,Recorded
+EVT-000877,LN-000514,2026-11-05,Assistance request,Collections contact,INT-018967,Yes,2026-11-09,4,Enrolled
+EVT-000878,LN-E01752,2026-11-06,Dispute,Customer contact,INT-019018,Yes,2026-11-07,1,Recorded
+EVT-000879,LN-E03313,2026-11-06,Dispute,Collections contact,INT-019052,Yes,2026-11-07,1,Recorded
+EVT-000880,LN-000514,2026-11-06,Assistance request,Customer contact,INT-019090,Yes,2026-11-13,7,Enrolled
+EVT-000881,LN-E03093,2026-11-07,Dispute,Customer contact,INT-019159,Yes,2026-11-09,2,Recorded
+EVT-000882,LN-E05277,2026-11-07,Bankruptcy notice,Mail notice,,Yes,2026-11-09,2,Recorded
+EVT-000883,LN-000008,2026-11-07,Assistance request,Customer contact,INT-019193,Yes,2026-11-12,5,Not eligible
+EVT-000884,LN-000860,2026-11-07,Dispute,Customer contact,INT-019206,Yes,2026-11-09,2,Recorded
+EVT-000885,LN-001154,2026-11-07,Bankruptcy notice,Mail notice,,Yes,2026-11-08,1,Recorded
+EVT-000886,LN-E00218,2026-11-08,Assistance request,Customer contact,INT-019213,Yes,2026-11-11,3,Enrolled
+EVT-000887,LN-E02513,2026-11-08,Dispute,Customer contact,INT-019255,Yes,2026-11-09,1,Recorded
+EVT-000888,LN-001368,2026-11-08,Assistance request,Customer contact,INT-019327,Yes,2026-11-12,4,Not eligible
+EVT-000889,LN-E01085,2026-11-09,Assistance request,Collections contact,INT-019359,Yes,2026-11-13,4,Enrolled
+EVT-000890,LN-E01112,2026-11-09,Dispute,Collections contact,INT-019360,Yes,2026-11-09,0,Recorded
+EVT-000891,LN-E01602,2026-11-09,Assistance request,Customer contact,INT-019373,Yes,2026-11-14,5,Enrolled
+EVT-000892,LN-E02351,2026-11-09,Bankruptcy notice,Mail notice,,Yes,2026-11-09,0,Recorded
+EVT-000893,LN-E02770,2026-11-09,Assistance request,Collections contact,INT-019394,Yes,2026-11-14,5,Enrolled
+EVT-000894,LN-E02993,2026-11-09,Assistance request,Collections contact,INT-019396,Yes,2026-11-16,7,Enrolled
+EVT-000895,LN-E03900,2026-11-09,Dispute,Customer contact,INT-019409,Yes,2026-11-11,2,Recorded
+EVT-000896,LN-001083,2026-11-09,Dispute,Collections contact,INT-019457,Yes,2026-11-11,2,Recorded
+EVT-000897,LN-E01272,2026-11-10,Assistance request,Customer contact,INT-019495,Yes,2026-11-15,5,Enrolled
+EVT-000898,LN-E01953,2026-11-10,Assistance request,Collections contact,INT-019506,Yes,2026-11-15,5,Not eligible
+EVT-000899,LN-E03060,2026-11-10,Assistance request,Collections contact,INT-019526,Yes,2026-11-16,6,Enrolled
+EVT-000900,LN-E03428,2026-11-10,Assistance request,Collections contact,INT-019534,Yes,2026-11-15,5,Enrolled
+EVT-000901,LN-E04538,2026-11-10,Assistance request,Collections contact,INT-019560,Yes,2026-11-13,3,Not eligible
+EVT-000902,LN-E04790,2026-11-10,Dispute,Customer contact,INT-019564,Yes,2026-11-11,1,Recorded
+EVT-000903,LN-000515,2026-11-10,Assistance request,Collections contact,INT-019594,Yes,2026-11-15,5,Enrolled
+EVT-000904,LN-000777,2026-11-10,Assistance request,Collections contact,INT-019600,Yes,2026-11-14,4,Enrolled
+EVT-000905,LN-E00079,2026-11-11,Dispute,Collections contact,INT-019623,Yes,2026-11-13,2,Recorded
+EVT-000906,LN-E00213,2026-11-11,Debt-management company,Mail notice,,Yes,2026-11-12,1,Recorded
+EVT-000907,LN-E04153,2026-11-11,Dispute,Customer contact,INT-019695,Yes,2026-11-12,1,Recorded
+EVT-000908,LN-E05162,2026-11-11,Dispute,Customer contact,INT-019717,Yes,2026-11-12,1,Recorded
+EVT-000909,LN-000271,2026-11-11,Assistance request,Customer contact,INT-019727,Yes,2026-11-18,7,Not eligible
+EVT-000910,LN-000514,2026-11-11,Assistance request,Customer contact,INT-019734,Yes,2026-11-15,4,Not eligible
+EVT-000911,LN-000743,2026-11-11,Assistance request,Customer contact,INT-019738,Yes,2026-11-16,5,Enrolled
+EVT-000912,LN-E00128,2026-11-12,Dispute,Collections contact,INT-019754,Yes,2026-11-13,1,Recorded
+EVT-000913,LN-E00799,2026-11-12,Assistance request,Collections contact,INT-019772,Yes,2026-11-18,6,Enrolled
+EVT-000914,LN-E01005,2026-11-12,Dispute,Customer contact,INT-019777,Yes,2026-11-13,1,Recorded
+EVT-000915,LN-E02396,2026-11-12,Dispute,Customer contact,INT-019801,Yes,2026-11-13,1,Recorded
+EVT-000916,LN-E02623,2026-11-12,Dispute,Customer contact,INT-019804,Yes,2026-11-13,1,Recorded
+EVT-000917,LN-E05111,2026-11-12,Assistance request,Collections contact,INT-019848,Yes,2026-11-16,4,Enrolled
+EVT-000918,LN-E05397,2026-11-12,Debt-management company,Mail notice,,Yes,2026-11-13,1,Recorded
+EVT-000919,LN-E00258,2026-11-13,Dispute,Customer contact,INT-019886,Yes,2026-11-15,2,Recorded
+EVT-000920,LN-E01297,2026-11-13,Assistance request,Collections contact,INT-019906,Yes,2026-11-18,5,Enrolled
+EVT-000921,LN-E02828,2026-11-13,Assistance request,Collections contact,INT-019935,Yes,2026-11-16,3,Enrolled
+EVT-000922,LN-E04341,2026-11-13,Assistance request,Collections contact,INT-019959,Yes,2026-11-15,2,Enrolled
+EVT-000923,LN-000422,2026-11-13,Assistance request,Collections contact,INT-019989,Yes,2026-11-17,4,Not eligible
+EVT-000924,LN-000450,2026-11-13,Assistance request,Customer contact,INT-019990,Yes,2026-11-17,4,Not eligible
+EVT-000925,LN-000672,2026-11-13,Assistance request,Collections contact,INT-019995,Yes,2026-11-15,2,Not eligible
+EVT-000926,LN-000864,2026-11-13,Assistance request,Customer contact,INT-020003,Yes,2026-11-17,4,Not eligible
+EVT-000927,LN-E01724,2026-11-14,Assistance request,Customer contact,INT-020044,Yes,2026-11-18,4,Enrolled
+EVT-000928,LN-E02633,2026-11-14,Assistance request,Customer contact,INT-020067,Yes,2026-11-16,2,Not eligible
+EVT-000929,LN-E00580,2026-11-15,Assistance request,Customer contact,INT-020142,Yes,2026-11-22,7,Enrolled
+EVT-000930,LN-E02029,2026-11-15,Assistance request,Customer contact,INT-020177,Yes,2026-11-21,6,Enrolled
+EVT-000931,LN-E02186,2026-11-15,Assistance request,Customer contact,INT-020183,Yes,2026-11-18,3,Enrolled
+EVT-000932,LN-000249,2026-11-15,Dispute,Customer contact,INT-020235,Yes,2026-11-17,2,Recorded
+EVT-000933,LN-E00222,2026-11-16,Dispute,Customer contact,INT-020260,Yes,2026-11-18,2,Recorded
+EVT-000934,LN-E01294,2026-11-16,Assistance request,Customer contact,INT-020282,Yes,2026-11-21,5,Enrolled
+EVT-000935,LN-E02261,2026-11-16,Assistance request,Customer contact,INT-020297,Yes,2026-11-20,4,Enrolled
+EVT-000936,LN-E04033,2026-11-16,Assistance request,Collections contact,INT-020333,Pending,,,Pending
+EVT-000937,LN-E04929,2026-11-16,Assistance request,Customer contact,INT-020356,Yes,2026-11-20,4,Enrolled
+EVT-000938,LN-000231,2026-11-16,Assistance request,Collections contact,INT-020372,Yes,2026-11-21,5,Enrolled
+EVT-000939,LN-E00241,2026-11-17,Assistance request,Collections contact,INT-020394,Yes,2026-11-21,4,Not eligible
+EVT-000940,LN-E00743,2026-11-17,Dispute,Customer contact,INT-020402,Yes,2026-11-17,0,Recorded
+EVT-000941,LN-E01487,2026-11-17,Assistance request,Collections contact,INT-020415,Pending,,,Pending
+EVT-000942,LN-E01709,2026-11-17,Assistance request,Collections contact,INT-020421,Yes,2026-11-20,3,Enrolled
+EVT-000943,LN-E01919,2026-11-17,Assistance request,Collections contact,INT-020425,Pending,,,Pending
+EVT-000944,LN-E02696,2026-11-17,Assistance request,Collections contact,INT-020446,Pending,,,Pending
+EVT-000945,LN-E02741,2026-11-17,Dispute,Customer contact,INT-020447,Yes,2026-11-19,2,Recorded
+EVT-000946,LN-E03229,2026-11-17,Assistance request,Customer contact,INT-020457,Yes,2026-11-22,5,Enrolled
+EVT-000947,LN-E03455,2026-11-17,Assistance request,Customer contact,INT-020459,Yes,2026-11-22,5,Enrolled
+EVT-000948,LN-E03582,2026-11-17,Dispute,Collections contact,INT-020462,Yes,2026-11-18,1,Recorded
+EVT-000949,LN-E03749,2026-11-17,Debt-management company,Mail notice,,Yes,2026-11-18,1,Recorded
+EVT-000950,LN-E03758,2026-11-17,Assistance request,Customer contact,INT-020469,Yes,2026-11-22,5,Enrolled
+EVT-000951,LN-E04710,2026-11-17,Debt-management company,Mail notice,,Yes,2026-11-18,1,Recorded
+EVT-000952,LN-001288,2026-11-17,Debt-management company,Mail notice,,Yes,2026-11-18,1,Recorded
+EVT-000953,LN-E00064,2026-11-18,Dispute,Collections contact,INT-020531,Yes,2026-11-19,1,Recorded
+EVT-000954,LN-E00416,2026-11-18,Assistance request,Customer contact,INT-020539,Pending,,,Pending
+EVT-000955,LN-E00513,2026-11-18,Dispute,Customer contact,INT-020540,Yes,2026-11-20,2,Recorded
+EVT-000956,LN-E01155,2026-11-18,Assistance request,Customer contact,INT-020550,Pending,,,Pending
+EVT-000957,LN-E02586,2026-11-18,Assistance request,Collections contact,INT-020577,Pending,,,Pending
+EVT-000958,LN-E03582,2026-11-18,Assistance request,Collections contact,INT-020596,Yes,2026-11-22,4,Not eligible
+EVT-000959,LN-E03825,2026-11-18,Assistance request,Collections contact,INT-020604,Yes,2026-11-21,3,Enrolled
+EVT-000960,LN-E04675,2026-11-18,Assistance request,Collections contact,INT-020624,Yes,2026-11-22,4,Enrolled
+EVT-000961,LN-000271,2026-11-18,Assistance request,Customer contact,INT-020642,Yes,2026-11-22,4,Enrolled
+EVT-000962,LN-000370,2026-11-18,Assistance request,Collections contact,INT-020645,Pending,,,Pending
+EVT-000963,LN-E01028,2026-11-19,Assistance request,Collections contact,INT-020690,Pending,,,Pending
+EVT-000964,LN-E02446,2026-11-19,Assistance request,Customer contact,INT-020712,Pending,,,Pending
+EVT-000965,LN-E02696,2026-11-19,Dispute,Customer contact,INT-020720,Yes,2026-11-20,1,Recorded
+EVT-000966,LN-E03348,2026-11-19,Assistance request,Customer contact,INT-020733,Pending,,,Pending
+EVT-000967,LN-E03351,2026-11-19,Debt-management company,Mail notice,,Yes,2026-11-20,1,Recorded
+EVT-000968,LN-E03904,2026-11-19,Bankruptcy notice,Mail notice,,Yes,2026-11-20,1,Recorded
+EVT-000969,LN-E04124,2026-11-19,Assistance request,Collections contact,INT-020756,Yes,2026-11-22,3,Not eligible
+EVT-000970,LN-E04675,2026-11-19,Bankruptcy notice,Mail notice,,Yes,2026-11-20,1,Recorded
+EVT-000971,LN-000095,2026-11-19,Assistance request,Collections contact,INT-020779,Pending,,,Pending
+EVT-000972,LN-E00248,2026-11-20,Assistance request,Collections contact,INT-020814,Pending,,,Pending
+EVT-000973,LN-E00295,2026-11-20,Dispute,Customer contact,INT-020816,Yes,2026-11-22,2,Recorded
+EVT-000974,LN-E00430,2026-11-20,Assistance request,Collections contact,INT-020819,Pending,,,Pending
+EVT-000975,LN-E00934,2026-11-20,Assistance request,Collections contact,INT-020831,Pending,,,Pending
+EVT-000976,LN-E01010,2026-11-20,Assistance request,Collections contact,INT-020832,Pending,,,Pending
+EVT-000977,LN-E02633,2026-11-20,Assistance request,Customer contact,INT-020864,Pending,,,Pending
+EVT-000978,LN-E03050,2026-11-20,Assistance request,Collections contact,INT-020877,Pending,,,Pending
+EVT-000979,LN-E03229,2026-11-20,Assistance request,Customer contact,INT-020879,Pending,,,Pending
+EVT-000980,LN-E03421,2026-11-20,Assistance request,Collections contact,INT-020883,Pending,,,Pending
+EVT-000981,LN-E03758,2026-11-20,Assistance request,Customer contact,INT-020886,Pending,,,Pending
+EVT-000982,LN-E04027,2026-11-20,Assistance request,Customer contact,INT-020891,Pending,,,Pending
+EVT-000983,LN-E04386,2026-11-20,Assistance request,Collections contact,INT-020894,Pending,,,Pending
+EVT-000984,LN-E04668,2026-11-20,Assistance request,Collections contact,INT-020900,Pending,,,Pending
+EVT-000985,LN-000224,2026-11-20,Assistance request,Customer contact,INT-020922,Pending,,,Pending
+EVT-000986,LN-E02114,2026-11-21,Dispute,Customer contact,INT-020970,Pending,,,Pending
+EVT-000987,LN-000423,2026-11-21,Dispute,Customer contact,INT-021023,Yes,2026-11-22,1,Recorded
+EVT-000988,LN-E00595,2026-11-22,Assistance request,Customer contact,INT-021054,Pending,,,Pending
+EVT-000989,LN-E02151,2026-11-22,Dispute,Customer contact,INT-021084,Pending,,,Pending
+EVT-000990,LN-E02561,2026-11-22,Assistance request,Customer contact,INT-021091,Pending,,,Pending
+EVT-000991,LN-E05381,2026-11-22,Assistance request,Customer contact,INT-021135,Pending,,,Pending
+EVT-000992,LN-E05416,2026-11-22,Assistance request,Customer contact,INT-021136,Pending,,,Pending

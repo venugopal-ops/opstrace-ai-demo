@@ -1,0 +1,25 @@
+# OpsTrace AI demo snapshot - files that must never be published
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets (the app needs none; live AI stays off)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local action-tracking records and their backups
+state/
+
+# Private working folders, editor and system files
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Safety net: answer-key files are never added to this repository
+**/ANSWER_KEY*
