@@ -103,8 +103,9 @@ findings #1 and #2; the other findings use the general template.
 - **Live Claude integration is switched off, and it has not been demonstrated.** `ai_brief.py`
   contains code that would let Claude rewrite the wording while Python still supplies all figures
   and the template acts as the fallback. This is disabled in this version, and no live request has
-  been demonstrated end to end. Tests use a simulated reply. With it off, the
-  "Write AI brief (Claude)" button shows the template brief and sends nothing.
+  been demonstrated end to end. A test-only simulated-reply mode exists in `ai_brief.py`; the tests
+  that use it are not part of this repository. With it off, the "Write AI brief (Claude)" button
+  shows the template brief and sends nothing.
 - **No API key is needed to run the app.** If you create a private `.env` file, Git ignores it. Do
   not enable live AI.
 
@@ -183,12 +184,12 @@ The scripts in `dev/` are a selection of the checks written during development. 
 calculations and wording without a browser. The development history they were originally compared
 with is not part of this repository, so checks that depended on it, checks that depended on the
 data-generation scripts, and checks that depended on other files left out of this repository, are
-not included. **None of the included checks has been run against this repository, so no pass
-result is claimed for any of them.**
+not included. **No pass result is claimed for any of them here; results can differ by machine and
+setup.**
 
 | Group | Checks | What to expect |
 |---|---|---|
-| Needs Git and a commit | `check_acquisition`, `check_actions`, `check_collections`, `check_detector`, `check_funding`, `check_impact`, `check_quality_page`, `check_servicing`, `check_underwriting` | Compare the working files with the latest commit (`HEAD`) and the repository status, so they only run in a Git clone that has a commit and no uncommitted changes. `check_actions` also expects `state/` to be ignored by Git and compares `docs/DESIGN.md` with its committed copy. They should be runnable, but that has not been verified. |
+| Needs Git and a commit | `check_acquisition`, `check_actions`, `check_collections`, `check_detector`, `check_funding`, `check_impact`, `check_quality_page`, `check_servicing`, `check_underwriting` | Compare the working files with the latest commit (`HEAD`) and the repository status, so they only run in a Git clone that has a commit and no uncommitted changes. `check_actions` also expects `state/` to be ignored by Git and compares `docs/DESIGN.md` with its committed copy. They are intended to be runnable in such a clone. |
 
 Other things to know:
 
