@@ -2,7 +2,7 @@
 
 > **Public edition.** Identical to the development design document except that section 7 (what was built into the synthetic data) and one paragraph in section 3 are replaced by neutral text.
 > Not included in this repository: `docs/mockups/`, `data/qa_evaluations.csv`, `data/ANSWER_KEY.md`, the data generators, the live-AI trial scripts, and some developer scripts that this document names (`dev/check_investigation.py`, `dev/check_opportunities.py`, `dev/check_lending_metrics.py`, `dev/component_preview.py`; `dev/check_patterns.py` was never part of the project history). Mentions of "the answer key" describe the original development process.
-> Section numbers, frozen rules and amendments are the originals, because the code and the developer checks cite them.
+> Section numbers, frozen rules and amendments are the originals, because the code and the developer checks cite them. References elsewhere in this document to files, scripts and commits that are not in this repository (for example `f0dd41e`) are historical; the status table below says what is built.
 
 Status: approved Phase 1 design (data model) and approved product layout
 (sections 8–11, approved after the Navy & Teal mockup review); visual design updated
@@ -21,6 +21,34 @@ Visual references:
 > not represent any real company's policy, process, people, customers or
 > performance. Lending rules described here are simplified illustrations, not
 > compliance or legal guidance.
+
+---
+
+## Implementation status and reading notes
+
+This document is the design record of the prototype: the original design plus
+amendments, each saying what it replaced. Where an amendment replaces earlier
+wording, the later one applies. Not everything that was approved has been built.
+The table says what exists in this version of the app. The labels rest on the source
+code in this repository: "Implemented" means that the implementation is present in the
+inspected source code. It does not necessarily mean that every visual behaviour has
+been independently tested or verified.
+
+| Status | Items |
+|---|---|
+| **Implemented** | Change detector, impact estimates and realised-result rules (11.1–11.3); Business Overview, the five lifecycle pages and reporting periods (9.2 with MR-1, 9.5, 9.6, UI-1); Business Opportunities, action tracking and the wording amendments (9.3, MR-2a to MR-7); Quality Insights as restyled (9.5.6); the AI Investigation template brief, which is the default (9.4.1, AI-1, AI-2, AI-10, AI-11) |
+| **Implemented, switched off** | The AI-written brief and its controls (9.4.2, 11.5, AI-8, AI-9). The code exists and live requests are off. This document does not claim that live Claude briefs have been demonstrated |
+| **Partly implemented** | Briefs for findings #1 and #2 only: testability questions, the implication line and the summary content brought forward from AI-3, AI-4 and AI-5 (AI-12, AI-13); the executive layout of AI Investigation (9.4.3), where the header, finding rail, tiles and six-step body exist (AI-11) |
+| **Approved, not built** | Executive summary panel on Business Overview (EX-1); the full generated executive summary and implication lines for the other findings (AI-4, AI-5); assistance-request success measure (AI-6); extensions of the AI-written brief (AI-7); the pattern view and "Management brief" button of 9.4.3; pattern and evidence-level rules (11.6) |
+| **Design only** | Calibration view in Quality Insights (3.1): the data file exists, no page uses it, and the calibration metric was deferred (10, 11.1) |
+| **Superseded** | The Navy & Teal colours (replaced by Blue & Violet, 9.1) |
+
+Reading notes: "the owner" is the project owner whose approval each change needed
+(see 9.3.1 and 11.5, AI-8 point 7). "CEO" and "executive" refer to the
+senior-management audience the pages are written for. M1–M4 are milestone labels,
+M2a-1 to M2a-4 are the steps of Amendment MR-4, and "Step" labels refer to the
+implementation plan in section 13 and its sub-steps. LOB is line of business, QA
+is quality assurance, and MTD is month to date.
 
 ---
 
@@ -67,9 +95,8 @@ QA (Quality Insights) is one important module, not the whole product.
 
 ## 3. Datasets (data dictionary)
 
-New data goes in a new folder, `data/lending/`. The existing
-`data/qa_evaluations.csv` and `data/ANSWER_KEY.md` stay untouched until a
-switch is approved.
+New data goes in a new folder, `data/lending/`. The original QA-only data file and
+the developer's answer key are not part of this public repository.
 
 "One row =" states exactly what each row counts.
 
@@ -99,6 +126,8 @@ Deliberately left out of version 1:
 
 ### 3.1 QA calibration design
 
+> **Status: design only.** The data file `qa_calibrations.csv` is part of the dataset, but no page in this version displays calibration results, and the calibration metric was deferred (see 10 and 11.1). The view described under "How the Calibration view displays it" below is design, not a built feature.
+
 **Purpose.** Calibration checks whether QA evaluators score consistently. It
 is separate from a *dispute* (an agent challenging their own score), which
 stays in `qa_evaluations` (disputed?, dispute outcome).
@@ -115,8 +144,8 @@ stays in `qa_evaluations` (disputed?, dispute outcome).
    final agreed rating is set where applicable.
 
 **Sampling assumption.** About 5% of evaluations are calibrated (roughly 2
-per evaluator per week), giving about 280 calibrated evaluations. Each one
-produces 12 rows (6 competencies + 6 risk items), about 3,400 rows in total.
+per evaluator per week), giving 244 calibrated evaluations in the shipped data. Each one
+produces 12 rows (6 competencies + 6 risk items), 2,928 rows in total.
 Agreeing items are recorded too, because agreement rates need them in the
 denominator. Roles: about 4 QA Evaluators and 1 Calibration Lead, all in
 `people`.
@@ -232,15 +261,15 @@ Tracing one customer journey from a Loan_ID:
   same-period counts is a fair approximation.
 - The data includes loans funded before the window, so servicing and
   collections have volume from the first week.
-- Rough sizes: about 60K website visits → 9K applications started → 6K
-  completed → 2.4K approved → 1.9K funded; about 18K servicing contacts; about
-  5–6K QA reviews.
+- Sizes in the shipped data: about 61K website sessions → 8.2K applications
+  started → 5.0K submitted → 1.9K approved → 1.5K new loans funded; about 21K
+  contacts; about 4.6K QA reviews.
 - The existing 6 supervisors and 54 agents are reused. Raymond Ortiz's team
   becomes Application Support; the Customer Service teams handle servicing; the
   Collections teams handle collections.
 - **Fairness rule:** demographic details are never used in synthetic approval
   decisions and never shown as an approval breakdown.
-- A fixed random seed makes the data identical every time it is generated.
+- The synthetic-data generator uses fixed random seeds. The generator is not included in this public repository.
 
 ---
 
@@ -459,6 +488,8 @@ labels and the brief message (wording only, no new calculations).
 - **No channel filter** for now (its meaning is not yet defined).
 
 No problem cards, recommendations or what-if on this page.
+
+> **Status: approved, not built.** The Executive summary panel described in this amendment does not exist in this version of the app.
 
 **Amendment EX-1 to 9.2 (executive summary; approved M2).** The rules above stay word for word, except
 that this amendment allows the executive summary below in addition to the executive brief and the
@@ -715,6 +746,9 @@ display only:
   Measures built from different records never overlap. The table notes "Overlaps with #x".
   Details lists the overlapping items and says "These estimates share cases; adding them would
   double-count." No total of estimates is shown anywhere on the page.
+  Estimates of different findings are never added together, whether or not an overlap
+  is flagged. Loan-volume estimates, for example, are all valued at the same average
+  funded loan, and several also use the same approval and funding rates (11.2).
 - **Wording:** never "revenue", "profit" or "saved"; estimates are never presented as realised
   results. Realised results and action tracking come in Step 10c.
 
@@ -753,9 +787,8 @@ ordered by the number of cases involved each week"); Details and the what-if wor
 differently from the table; the rules checklist led with p-values and test names; some labels used
 internal or statistical terms. *New:* the wording below. *Reason:* a CEO must be able to see why
 findings appear in their order and read each finding without statistical or internal terminology,
-while every figure stays auditable. *Status:* approved; implementation pending in steps M2a-1 to
-M2a-4 (point 8). Until a step is committed, the page keeps the earlier wording for the items in that
-step.
+while every figure stays auditable. *Status:* approved and implemented (see point 8 for its steps); amendments MR-5 and MR-6 later
+replaced some of its wording.
 
 1. **Why this order (M2a-1).** Replaces the MR-2b ranking note under "High priority" with:
    "Why this order: Findings are grouped by the size, consistency and strength of evidence behind
@@ -1059,6 +1092,8 @@ realised column) with the button below it. The Action tracking section and the B
 
 #### 9.4.2 AI Investigation, Step 12: AI-written brief (button-triggered)
 
+> **Status:** implemented and switched off; see the editorial note at the start of 11.5.
+
 - **Default:** the Step 11 template brief, exactly as in 9.4.1.
 - **Button "Write AI brief (Claude)":** sends one request for the selected problem only, with a
   spinner ("Claude is writing the brief…"). A small note says each AI brief is one paid request.
@@ -1098,8 +1133,7 @@ spinner, amber note, labels, pills, toggles, footers and every safeguard stay as
 #### 9.4.3 AI Investigation, executive layout (approved M1; takes effect in M2–M4)
 
 The page shows the conclusion first and technical detail only on request. Analytical rules are in
-11.4 (amendments AI-1 to AI-6), 11.5 (amendment AI-7) and 11.6. Until M2 is implemented, the page
-behaves as in 9.4.1 and 9.4.2.
+11.4 (amendments AI-1 to AI-6), 11.5 (amendment AI-7) and 11.6. **Status:** partly implemented. Amendments AI-11, AI-12 and AI-13 built the header, finding rail, tiles and six-step body, and enriched the briefs for findings #1 and #2. The generated executive summary, the pattern view ("Where is it happening?") and the "Management brief" button described below are approved but not built.
 
 - **Visible first, in this order:**
   1. **Header:** the MR-2b headline, "#N of 17", business area, technical finding title (small),
@@ -1438,7 +1472,7 @@ the table beside it. Display only; with more reasons the chart is unchanged.
 **Approved formula change (Step 7b): the Business Overview "Repeat contacts" card** used to
 divide by all contacts, including the Collections and Application Support contacts where
 repeats are never recorded, which understated the rate. It now divides by tracked contacts
-only and is labelled "Repeat contacts (of tracked)": Last 4 weeks 12.7% → 15.6% (was shown as
+only and is labelled "Repeat contacts (of tracked)": Last 4 weeks 12.7% → 15.5% (was shown as
 10.4% → 12.9%); month to date 12.8% → 15.6%. `lending_metrics.py` and
 `dev/check_lending_metrics.py` were updated together, each with a note explaining the change.
 
@@ -1576,7 +1610,7 @@ checked by `dev/check_lending_metrics.py` (rolling, Month-to-date and period-rul
 | Funding (built, Step 7a; see 9.5.3) | offers accepted % (approvals at least 5 days old), loans funded, new loan funding, funding success %, days to fund, in progress now (point in time) | bar: days to fund by payment method; bar: failed and cancelled by reason; bar: amount funded by week; line: days to fund by week | payment method, loan purpose |
 | Customer Servicing (built, Step 7b; see 9.5.4) | contacts, resolved first time % (servicing teams), repeat contacts % (of tracked), resolution time (hours), complaints per 1,000 contacts, open complaints (point in time) | bar: contacts by reason; table: complaint categories; bar: contacts by week; line: repeat % by week | channel, team, contact reason |
 | Collections & Recovery (built, Step 8a; see 9.5.5) | 30+ days past due %, customers reached %, promise rate %, promises kept %, collected $ (by date received), accounts cured (per weekly snapshot) | bar: past-due accounts by bucket (point in time); table: special events; bar: collected by week; line: promises kept by week | delinquency bucket, attempt type, event type (events table only) |
-| Business Opportunities | opportunities, high priority, largest estimated gain, actions implemented | ranked table; what-if comparison; action tracking | area, priority, sort |
+| Business Opportunities (built; see 9.3) | findings identified, high priority, improvements, under observation (MR-5), plus a "Largest estimated opportunity" card | priority cards; comparison table (fold-out); what-if; action tracking | business area |
 | Quality Insights (restyled, Step 8b; see 9.5.6) | existing 3 QA metrics + 3 scores (unchanged); calibration gap not added yet (a new metric, to be proposed separately) | existing 4 weekly charts in the shared style; counts table | supervisor, agent, LOB / campaign, channel, CTQ category, risk item (unchanged); evaluator not added yet |
 
 ---
@@ -1588,23 +1622,27 @@ The capability runs across all modules. Who does what:
 | Step | Done by | Output |
 |---|---|---|
 | 1. Detect problems | **Python** change detector, one shared rule: big enough, enough cases, not a single-week spike | A list of findings with their actual evidence and sample sizes |
-| 2. Rank and describe | **Python** (priority from size, evidence strength and estimated impact) | Opportunity records for Business Opportunities |
+| 2. Rank and describe | **Python** (priority and order from size, consistency, strength of evidence and cases involved; estimated impact does not affect the order) | Opportunity records for Business Opportunities |
 | 3. Estimate impact | **Python**, from explicit assumptions | Full-opportunity estimate, with its assumptions stored alongside |
 | 4. What-if scenarios | **Python**, same assumptions, user-chosen improvement size | Baseline, projected outcome, incremental impact |
-| 5. Investigate | **AI** writes the six-step brief from an evidence pack prepared by Python | Problem, evidence, contributing factors, proposed solution, impact, success measure |
+| 5. Investigate | **Python** writes the six-step template brief from an evidence pack; **Claude** can optionally reword it (switched off in this version) | Problem, evidence, contributing factors, proposed solution, impact, success measure |
 | 6. Track actions | User marks actions Proposed → Approved → Implemented | Action status |
 | 7. Measure realised improvement | **Python**, from data after implementation | Realised result, shown beside (never replacing) the estimate |
 
 Rules:
 
-- **Python calculates every number.** The AI interprets the evidence, explains
-  possible causes and recommends actions. It never invents a number; every
-  number in a brief must appear in the evidence pack (automatic check).
+- **Python calculates every number.** The brief sets out the evidence, hypotheses
+  to check and options to test, and never states a cause as fact. Any AI wording
+  never invents a number; every number in a brief must appear in the evidence pack
+  (automatic check).
 - **The answer key is never read** by the app, the detector or the AI. Only test
   scripts may read it, to check that the detector finds the planted patterns and
   labels the traps inconclusive.
-- **Nothing is hard-coded.** The opportunities in the mockup are illustrative;
-  the app lists whatever the detector finds in the data.
+- **No finding, number or estimate is hard-coded.** The opportunities in the mockup
+  are illustrative; the app lists whatever the detector finds in the data. The
+  approved headlines, management focus and "why it matters" wording for the current
+  17 findings are fixed text, with every figure filled in by Python (9.3.1, MR-2b,
+  MR-6); a finding without approved wording shows its technical title.
 - **Contributing factors** are tagged Confirmed, Hypothesis or Timing only.
   Correlation and coincidental timing are never presented as proof of cause.
 - **Actual, estimate and realised stay separate** (section 9.1). An estimate is
@@ -1730,6 +1768,10 @@ and for **snapshot rates**, on average at least **5 loans with the rarer outcome
 snapshot in each window**. Failing it gives "Inconclusive: too few events". This follows the
 standard rule for these tests; it was not chosen to keep or remove particular findings.
 Averages and counts are unchanged (their gates already count what is measured).
+
+> **Editorial note for the public edition (not an amendment; no rule, threshold or number is changed).**
+> *Why it is here:* the sentence "Step 10 will add estimated money impact to the ranking" (under Priority) appears to contradict Amendments MR-4, MR-5 and MR-6 and section 11.2, which say that estimated impact does not determine priority or ranking.
+> *What it clarifies:* the sentence states a plan for Step 10. In the app as built, `detector.py` contains no impact or estimate logic, and priority and order depend on the size, consistency and strength of the evidence and on the cases involved. The text above and below this note is the original, unchanged.
 
 **Not scanned in Step 9a** (and why): measures with no good or bad direction (visits,
 contacts, decisions, manual-review share); point-in-time counts (pending, in progress, open
@@ -2004,6 +2046,10 @@ effect; until then the page behaves as described above.
 
 Claude writes the wording of the six-step brief (11.4); Python keeps every fact and number. If
 anything fails, the Step 11 template brief is shown.
+
+> **Editorial note for the public edition (not an amendment; no rule, limit or number is changed).**
+> *Why it is here:* sections 9.4.2 and 11.5 describe the AI-written brief in the present tense, which could be read as saying that the app produces Claude-written briefs. In the app as built, `LIVE_REQUESTS_ENABLED` is `False` and the template brief is the default.
+> *What it clarifies:* the AI-written brief is implemented but switched off. This document specifies its controls; it does not claim that live Claude briefs have been demonstrated. The rules below are the original text, unchanged.
 
 1. **Model and calls.** Claude Sonnet 5.5 (`claude-sonnet-5-5`) through the official `anthropic`
    Python package. One request per brief, only when the user presses the button. **One retry
@@ -2303,8 +2349,8 @@ re-rank findings, never change an estimate or an overlap, and never state a caus
 - The new QA data keeps all 24 existing columns and adds link, evaluator,
   calibration and dispute fields, so the existing calculations keep working.
 - The QA calculation checks are re-run (adapted) against the new data.
-- The existing QA data, answer key and generator stay in place until a switch
-  is approved, and remain recoverable from Git history.
+- The existing QA data, answer key and generator are kept in the development
+  repository and are not part of this public repository.
 
 ---
 
