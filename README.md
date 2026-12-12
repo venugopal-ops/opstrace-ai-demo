@@ -181,13 +181,13 @@ checking the effect on any deployment.
 
 The scripts in `dev/` are a selection of the checks written during development. They check
 calculations and wording without a browser. The development history they were originally compared
-with is not part of this repository, so checks that depended on it, and checks that depended on the
-data-generation scripts, are not included. **None of the included checks has been run against this
-repository, so no pass result is claimed for any of them.**
+with is not part of this repository, so checks that depended on it, checks that depended on the
+data-generation scripts, and checks that depended on other files left out of this repository, are
+not included. **None of the included checks has been run against this repository, so no pass
+result is claimed for any of them.**
 
 | Group | Checks | What to expect |
 |---|---|---|
-| Needs no Git | `check_business_overview` | Needs only Python and the data. |
 | Needs Git and a commit | `check_acquisition`, `check_actions`, `check_collections`, `check_detector`, `check_funding`, `check_impact`, `check_quality_page`, `check_servicing`, `check_underwriting` | Compare the working files with the latest commit (`HEAD`) and the repository status, so they only run in a Git clone that has a commit and no uncommitted changes. `check_actions` also expects `state/` to be ignored by Git and compares `docs/DESIGN.md` with its committed copy. They should be runnable, but that has not been verified. |
 
 Other things to know:
