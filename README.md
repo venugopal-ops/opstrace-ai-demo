@@ -4,9 +4,9 @@
 investigation: what changed, how strong the evidence is, what may be worth checking, what it could be worth, and how
 success would be measured.
 
-> **Status: working prototype, not deployed.** All data is synthetic. Live AI requests are switched **off**, and the
-> app makes **no Anthropic API calls** by default. There is no public URL yet; one will be added here only when a
-> deployment exists.
+> **Status: working prototype, deployed as a public demo at <https://opstrace-ai.streamlit.app>.** All data is
+> synthetic. Live AI requests are switched **off**, and the app makes **no Anthropic API calls** by default. The demo
+> needs no secrets.
 
 > **About this public copy.** This branch (`capstone`) is a clean snapshot of the finished capstone project. The
 > data-generator scripts, the answer-key files and the private working-rules file are not published here, and the
@@ -323,7 +323,8 @@ docs/DESIGN.md                Full design record
 
 ## 12. Known limitations
 
-- **Not deployed.** The app runs locally. No public URL, hosting configuration or deployment files exist yet.
+- **Hosted demo.** The app runs on Streamlit Community Cloud at <https://opstrace-ai.streamlit.app>. Free hosting can
+  put an idle app to sleep, so the first visit after a quiet period takes longer.
 - **Saved actions are temporary, shared and not private.** Action tracking on Business Opportunities saves to one local
   file, by default `state/actions.json` inside the project folder. The `state/` folder is created the first time an
   action is saved, and backups are named `state/actions_backup_<date and time>.json`. `state/` is ignored by Git.
