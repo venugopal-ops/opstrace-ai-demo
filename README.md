@@ -161,12 +161,14 @@ The rules are in `docs/DESIGN.md` sections 11.4 (template briefs) and 11.5 (AI-w
 | Data | Synthetic CSV files in `data/` |
 | Saved actions | One local JSON file (see section 12) |
 
-These versions are pinned in `requirements.txt`.
+These five versions, and the 43 packages they depend on (48 in all), are pinned to exact versions in
+`requirements.txt`, so a fresh install matches the tested one.
 
 ## 7. Getting started (Windows)
 
 These steps use Windows PowerShell. The project has been **developed and tested locally on Python 3.14.5**. That is the
-tested version, not a stated minimum. Other Python 3 versions have not been tested.
+tested version. The pinned packages need **Python 3.12 or newer** (NumPy 2.5.5 requires it). Other Python versions
+have not been tested.
 
 **1. Open PowerShell in the project folder**
 
@@ -191,20 +193,21 @@ python -m venv .venv
 **4. Start the app**
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
 ```
 
 **5. Open it** in a browser at <http://localhost:8501>. The first page load takes roughly 20 to 30 seconds while the
 detector runs. Later loads are quick. Stop the app with `Ctrl+C` in the PowerShell window.
 
-The project's Streamlit settings (`.streamlit/config.toml`) run the app without opening a browser automatically, accept
-connections only from this computer, and apply the dark theme.
+The project's Streamlit settings (`.streamlit/config.toml`) run the app without opening a browser automatically and apply
+the dark theme. The `--server.address localhost` option in the command above makes the app accept connections only from
+this computer. It is not in the settings file, because a hosted deployment must be reachable by its hosting platform.
 
 **Optional: simulated AI preview** (no API call, no cost). Start the app like this instead:
 
 ```powershell
 $env:OPSTRACE_SIMULATED_AI = "1"
-.\.venv\Scripts\python.exe -m streamlit run app.py
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
 ```
 
 Then press **Write AI brief (Claude)** on the AI Investigation page. To go back to the normal mode, close the

@@ -8,9 +8,6 @@ gatherUsageStats = false
 # Run without the first-run email prompt and without opening a browser
 # automatically. Open http://localhost:8501 yourself.
 headless = true
-# Only accept connections from this computer (not from other devices on the
-# network).
-address = "localhost"
 
 [theme]
 # Blue & Violet theme (docs/DESIGN.md section 9.1, "Visual standard").
