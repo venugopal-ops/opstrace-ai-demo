@@ -1,0 +1,66 @@
+﻿Employee_ID,Name,Role,Team,Supervisor
+EMP-001,Raymond Ortiz,Supervisor,Application Support,
+EMP-002,Diane Holloway,Supervisor,Collections,
+EMP-003,Marcus Bennett,Supervisor,Collections,
+EMP-004,Teresa Alvarez,Supervisor,Collections,
+EMP-005,Gregory Lindqvist,Supervisor,Customer Servicing,
+EMP-006,Natalie Brooks,Supervisor,Customer Servicing,
+EMP-007,Andrew Young,Agent,Application Support,Raymond Ortiz
+EMP-008,Anthony Garcia,Agent,Application Support,Raymond Ortiz
+EMP-009,Daniel Young,Agent,Application Support,Raymond Ortiz
+EMP-010,Mark Gray,Agent,Application Support,Raymond Ortiz
+EMP-011,Michelle Foster,Agent,Application Support,Raymond Ortiz
+EMP-012,Richard Russell,Agent,Application Support,Raymond Ortiz
+EMP-013,Ryan Ward,Agent,Application Support,Raymond Ortiz
+EMP-014,Sarah Reyes,Agent,Application Support,Raymond Ortiz
+EMP-015,Stephanie Perry,Agent,Application Support,Raymond Ortiz
+EMP-016,James Edwards,Agent,Collections,Diane Holloway
+EMP-017,Jason Wood,Agent,Collections,Diane Holloway
+EMP-018,Kevin Evans,Agent,Collections,Diane Holloway
+EMP-019,Linda Price,Agent,Collections,Diane Holloway
+EMP-020,Megan Walker,Agent,Collections,Diane Holloway
+EMP-021,Michael Stewart,Agent,Collections,Diane Holloway
+EMP-022,Michelle Young,Agent,Collections,Diane Holloway
+EMP-023,Ryan Wood,Agent,Collections,Diane Holloway
+EMP-024,Susan Sanders,Agent,Collections,Diane Holloway
+EMP-025,Ashley Edwards,Agent,Collections,Marcus Bennett
+EMP-026,Christopher Sullivan,Agent,Collections,Marcus Bennett
+EMP-027,Jennifer Wood,Agent,Collections,Marcus Bennett
+EMP-028,Kevin Davis,Agent,Collections,Marcus Bennett
+EMP-029,Laura Wright,Agent,Collections,Marcus Bennett
+EMP-030,Linda Simmons,Agent,Collections,Marcus Bennett
+EMP-031,Matthew Russell,Agent,Collections,Marcus Bennett
+EMP-032,Rachel Ross,Agent,Collections,Marcus Bennett
+EMP-033,Ryan Walker,Agent,Collections,Marcus Bennett
+EMP-034,Stephanie Wood,Agent,Collections,Marcus Bennett
+EMP-035,Amanda Evans,Agent,Collections,Teresa Alvarez
+EMP-036,Amanda Morgan,Agent,Collections,Teresa Alvarez
+EMP-037,Ashley Turner,Agent,Collections,Teresa Alvarez
+EMP-038,David Cooper,Agent,Collections,Teresa Alvarez
+EMP-039,Emily Turner,Agent,Collections,Teresa Alvarez
+EMP-040,Jason Turner,Agent,Collections,Teresa Alvarez
+EMP-041,Joseph Fisher,Agent,Collections,Teresa Alvarez
+EMP-042,Mary Wright,Agent,Collections,Teresa Alvarez
+EMP-043,Brandon Perry,Agent,Customer Servicing,Gregory Lindqvist
+EMP-044,Brian Morgan,Agent,Customer Servicing,Gregory Lindqvist
+EMP-045,Laura Sullivan,Agent,Customer Servicing,Gregory Lindqvist
+EMP-046,Laura Ward,Agent,Customer Servicing,Gregory Lindqvist
+EMP-047,Michelle Ross,Agent,Customer Servicing,Gregory Lindqvist
+EMP-048,Michelle Simmons,Agent,Customer Servicing,Gregory Lindqvist
+EMP-049,Sandra Simmons,Agent,Customer Servicing,Gregory Lindqvist
+EMP-050,Sarah Anderson,Agent,Customer Servicing,Gregory Lindqvist
+EMP-051,Thomas Walker,Agent,Customer Servicing,Gregory Lindqvist
+EMP-052,Andrew Davis,Agent,Customer Servicing,Natalie Brooks
+EMP-053,Barbara Simmons,Agent,Customer Servicing,Natalie Brooks
+EMP-054,Eric Ward,Agent,Customer Servicing,Natalie Brooks
+EMP-055,James Stewart,Agent,Customer Servicing,Natalie Brooks
+EMP-056,Jennifer Hughes,Agent,Customer Servicing,Natalie Brooks
+EMP-057,Mark Garcia,Agent,Customer Servicing,Natalie Brooks
+EMP-058,Michael Hughes,Agent,Customer Servicing,Natalie Brooks
+EMP-059,Rebecca Collins,Agent,Customer Servicing,Natalie Brooks
+EMP-060,Robert Parker,Agent,Customer Servicing,Natalie Brooks
+EMP-061,Helen Carter,QA Evaluator,Quality Assurance,Monica Whitfield
+EMP-062,Victor Okafor,QA Evaluator,Quality Assurance,Monica Whitfield
+EMP-063,Grace Lindholm,QA Evaluator,Quality Assurance,Monica Whitfield
+EMP-064,Samuel Ortega,QA Evaluator,Quality Assurance,Monica Whitfield
+EMP-065,Monica Whitfield,Calibration Lead,Quality Assurance,

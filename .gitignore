@@ -1,0 +1,33 @@
+# Project toolbox (rebuild with requirements.txt)
+.venv/
+venv/
+
+# Temporary files Python creates automatically
+__pycache__/
+*.pyc
+
+# Secrets such as the Anthropic API key - never commit.
+# The app needs none, and live AI stays off. The example file is safe: it holds only a blank key.
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local action-tracking records and their backups (Step 10c) - never commit
+state/
+
+# Local Claude Code settings and paths on this computer - never commit
+.claude/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Safety net: these files are never added to this public repository
+**/ANSWER_KEY*
+CLAUDE.md
+generate_data.py
+generate_lending_data.py
+/data/qa_evaluations.csv

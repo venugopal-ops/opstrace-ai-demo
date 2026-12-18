@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpsTrace AI - design system reference (internal, not part of the app)</title>
+<style>
+  :root { --bg: #07080F; --panel: #0E1224; --panel-2: #141A33; --line: rgba(120,132,255,.14); --line-strong: rgba(120,132,255,.28);
+          --ink: #ECEEFA; --ink-2: #AEB4D0; --ink-3: #7D84A8; --grad: linear-gradient(90deg, #5B7CFF, #8B5CF6);
+          --good: #34D399; --bad: #F2637A; --est-line: #6F5BD6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", Inter, system-ui, sans-serif; font-size: 13px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 22px; }
+  h1 { font-size: 19px; margin: 0 0 4px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .warn { color: #F5A65B; margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .card h3 { margin: 0 0 8px; font-size: 14px; } .card p { color: var(--ink-2); line-height: 1.5; margin: 0 0 8px; }
+  .sw { display: grid; grid-template-columns: 36px 1fr auto; gap: 10px; align-items: center; padding: 5px 0; border-top: 1px solid var(--line); }
+  .sw:first-of-type { border-top: 0; }
+  .chip { width: 36px; height: 20px; border-radius: 5px; border: 1px solid var(--line-strong); }
+  code { color: var(--ink-3); font-size: 12px; }
+  .kind { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-right: 6px; }
+  .box { display: inline-block; border-radius: 7px; padding: 4px 10px; color: var(--ink-2); white-space: nowrap; } .box b { color: var(--ink); }
+  .actual { background: var(--panel-2); border: 1px solid var(--line); }
+  .estimate { border: 1px dashed var(--est-line); background: rgba(139,92,246,.10); }
+  .realised { border: 1px solid rgba(52,211,153,.45); background: rgba(52,211,153,.08); }
+  ul { margin: 0; padding-left: 18px; color: var(--ink-2); line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>OpsTrace AI design system - reference</h1>
+  <p class="warn">Internal design reference for review and implementation. This page is NOT part of the OpsTrace AI application and its sample content must not appear on any app page.</p>
+  <div class="grid">
+    <div class="card"><h3>Colours</h3>
+      <div class="sw"><span class="chip" style="background:#07080F"></span><span>Page background (near-black navy)</span><code>#07080F</code></div>
+      <div class="sw"><span class="chip" style="background:#090B15"></span><span>Sidebar</span><code>#090B15</code></div>
+      <div class="sw"><span class="chip" style="background:#0E1224"></span><span>Cards; raised #141A33; border blue-tinted 14%</span><code>#0E1224</code></div>
+      <div class="sw"><span class="chip" style="background:linear-gradient(90deg,#5B7CFF,#8B5CF6)"></span><span>Brand gradient: page title, active menu, primary buttons</span><code>#5B7CFF → #8B5CF6</code></div>
+      <div class="sw"><span class="chip" style="background:#5B7CFF"></span><span>Chart series 1 (electric blue)</span><code>#5B7CFF</code></div>
+      <div class="sw"><span class="chip" style="background:#D36AB0"></span><span>Chart series 2 (orchid), only when comparing</span><code>#D36AB0</code></div>
+      <div class="sw"><span class="chip" style="background:#34D399"></span><span>Good / improvement</span><code>#34D399</code></div>
+      <div class="sw"><span class="chip" style="background:#F2637A"></span><span>Bad / deterioration</span><code>#F2637A</code></div>
+      <div class="sw"><span class="chip" style="background:#F5A65B"></span><span>Attention (detected issues only)</span><code>#F5A65B</code></div>
+      <div class="sw"><span class="chip" style="background:#ECEEFA"></span><span>Text: primary / secondary / muted</span><code>#ECEEFA · #AEB4D0 · #7D84A8</code></div>
+    </div>
+    <div class="card"><h3>Actual, estimate, realised</h3>
+      <p><span class="kind" style="color:#7D84A8">Actual</span><span class="box actual"><b>16.5% → 32.0%</b> measured</span><br>Measured performance from recorded data.</p>
+      <p><span class="kind" style="color:#B6A4FF">Estimate</span><span class="box estimate"><b>+23 loans</b> per 4 weeks</span><br>Potential improvement or projected impact, with stated assumptions.</p>
+      <p><span class="kind" style="color:#34D399">Realised</span><span class="box realised"><b>measured after action</b></span><br>Improvement actually achieved after implementation.</p>
+      <p>Used on Business Opportunities, AI Investigation and action tracking. Not on the Business Overview.</p>
+    </div>
+    <div class="card"><h3>Charts and type</h3>
+      <ul>
+        <li>One series: electric blue. Two series: blue + orchid (checked for colour-vision deficiency). Violet is a brand accent, not a series colour.</li>
+        <li>Comparison windows shaded: grey = previous 8 weeks, violet tint = last 4 weeks.</li>
+        <li>Status colours (green / red / amber) are never series colours and always come with an arrow or a word.</li>
+        <li>Text: page title 19px (gradient), section titles 14px, body 13px, labels and secondary text 12px, nothing below 11px.</li>
+        <li>Layout at 100% zoom: sidebar 244px (all group headings on one line), 12px gaps, 10px card radius; tested at 1440px and 1280px.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

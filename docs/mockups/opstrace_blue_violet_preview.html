@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpsTrace AI - Business Overview preview (Blue & Violet)</title>
+<style>
+  /* Design tokens: see docs/mockups/opstrace_design_system.html (review reference only) */
+  :root {
+    --bg: #07080F; --side: #090B15; --panel: #0E1224; --panel-2: #141A33;
+    --line: rgba(120,132,255,.14); --line-strong: rgba(120,132,255,.28);
+    --ink: #ECEEFA; --ink-2: #AEB4D0; --ink-3: #7D84A8;
+    --grad: linear-gradient(90deg, #5B7CFF 0%, #8B5CF6 100%);
+    --s1: #5B7CFF; --s2: #D36AB0;
+    --good: #34D399; --bad: #F2637A;
+    --gap: 12px; --r: 10px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #04050A; font-family: "Segoe UI", Inter, system-ui, sans-serif; color: var(--ink); font-size: 13px; }
+  a { color: #8EA2FF; text-decoration: none; font-weight: 600; }
+
+  .app { display: grid; grid-template-columns: 244px minmax(0, 1fr); min-height: 100vh; background: var(--bg);
+         background-image: radial-gradient(1100px 380px at 75% -12%, rgba(91,124,255,.10), transparent 60%),
+                           radial-gradient(700px 320px at 0% 100%, rgba(139,92,246,.06), transparent 60%); }
+
+  /* ---------- Sidebar ---------- */
+  .side { background: var(--side); border-right: 1px solid var(--line); padding: 16px 8px; display: flex; flex-direction: column; gap: 1px; }
+  .brand { display: flex; align-items: center; gap: 9px; padding: 0 8px 12px; }
+  .logo { width: 28px; height: 28px; border-radius: 8px; background: var(--grad); display: grid; place-items: center;
+          font-weight: 800; font-size: 12px; color: #fff; box-shadow: 0 0 16px rgba(110,110,255,.40); }
+  .brand b { font-size: 15px; }
+  .group { font-size: 11px; letter-spacing: .01em; color: var(--ink-3); padding: 12px 4px 4px 10px; text-transform: uppercase; white-space: nowrap; }
+  .nav { display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 7px; color: var(--ink-2); font-size: 13px; position: relative; white-space: nowrap; }
+  .nav svg { width: 15px; height: 15px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .nav.on { color: var(--ink); font-weight: 600; background: linear-gradient(90deg, rgba(91,124,255,.20), rgba(139,92,246,.07)); }
+  .nav.on::before { content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 3px; border-radius: 3px; background: var(--grad); }
+  .nav.on svg { stroke: #8EA2FF; }
+  .side-foot { margin-top: auto; padding: 12px 10px 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-3); line-height: 1.5; }
+
+  /* ---------- Main ---------- */
+  .main { padding: 16px 22px 22px; display: flex; flex-direction: column; gap: var(--gap); min-width: 0; }
+  .top { display: flex; align-items: center; gap: 12px; }
+  .top h1 { font-size: 19px; margin: 0; font-weight: 650; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .period { color: var(--ink-3); font-size: 13px; } .period b { color: var(--ink-2); font-weight: 600; }
+  .spacer { flex: 1; }
+  .badge { font-size: 12px; font-weight: 600; padding: 3px 11px; border-radius: 999px; color: #C9BCFF;
+           background: rgba(139,92,246,.12); border: 1px solid rgba(139,92,246,.35); white-space: nowrap; }
+  .label { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+  .good { color: var(--good); } .bad { color: var(--bad); } .muted { color: var(--ink-3); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; }
+  .card h3 { margin: 0 0 8px; font-size: 14px; font-weight: 600; } .card h3 span { font-weight: 400; color: var(--ink-3); font-size: 13px; margin-left: 6px; }
+  .sec { display: flex; align-items: baseline; gap: 10px; margin: 4px 0 -4px; } .sec h2 { margin: 0; font-size: 14px; font-weight: 650; } .sec span { color: var(--ink-3); }
+
+  /* Executive brief: three clearly separated messages */
+  .brief { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-radius: var(--r);
+           background: linear-gradient(90deg, rgba(91,124,255,.11), rgba(139,92,246,.05)); border: 1px solid var(--line-strong); }
+  .brief > div { padding: 13px 20px; }
+  .brief > div + div { border-left: 1px solid var(--line-strong); }
+  .brief .label { margin-bottom: 5px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+  .brief p { margin: 0; color: var(--ink-2); line-height: 1.5; } .brief p b { color: var(--ink); font-weight: 600; }
+  .brief .pending { color: var(--ink-3); font-style: italic; }
+
+  /* KPI tiles */
+  .kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap); }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 13px 11px; position: relative; overflow: hidden; }
+  .kpi::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--grad); opacity: .5; }
+  .kpi .val { font-size: 24px; font-weight: 650; margin: 4px 0 2px; white-space: nowrap; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+  .kpi .val small { font-size: 12px; color: var(--ink-3); font-weight: 400; margin-left: 4px; letter-spacing: 0; }
+  .chg { font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; } .chg .muted { margin-left: 6px; }
+  .inprog { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 600; color: #C3CEFF; white-space: nowrap;
+            background: rgba(91,124,255,.14); border: 1px solid rgba(91,124,255,.40); border-radius: 999px; padding: 2px 9px; }
+
+  /* Funnel */
+  .funnel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr) 76px) minmax(0, 1fr); align-items: stretch; }
+  .stage { background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 9px 8px; text-align: center;
+           display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+  .stage .num { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .stage .nm { color: var(--ink-2); line-height: 1.3; }
+  .conv { align-self: center; text-align: center; font-size: 12px; color: var(--ink-3); line-height: 1.4; }
+  .conv .pct { font-size: 14px; font-weight: 650; color: var(--ink); }
+  .conv .arr { font-size: 14px; color: #8EA2FF; line-height: 1; }
+
+  /* Charts */
+  .row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+  .legend { display: flex; gap: 16px; font-size: 12px; color: var(--ink-3); margin-top: 4px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; margin-right: 6px; }
+
+  /* Business-area cards: four, then three */
+  .areas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
+  .areas.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .area { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 11px 14px 10px; display: flex; flex-direction: column; min-width: 0; }
+  .area .hd { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .m { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); min-height: 46px; }
+  .m .n { color: var(--ink-2); min-width: 0; line-height: 1.35; } .m .r { text-align: right; white-space: nowrap; }
+  .m .v { display: block; font-weight: 650; font-size: 15px; line-height: 1.25; font-variant-numeric: tabular-nums; }
+  .m .c { display: block; font-size: 12px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .area a { font-size: 12px; margin-top: 5px; }
+
+  .tip { position: fixed; pointer-events: none; background: #0B0E1E; border: 1px solid var(--line-strong); color: var(--ink);
+         font-size: 12px; padding: 6px 9px; border-radius: 6px; display: none; z-index: 9; }
+</style>
+</head>
+<body>
+<!-- Business Overview preview. This is the whole page: it ends after the seven business-area cards.
+     Figures are the actual Step 4 calculations (last 4 weeks vs previous 8 weeks). -->
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="logo">OT</div><b>OpsTrace AI</b></div>
+    <div class="group">Overview</div>
+    <div class="nav on"><svg viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Business Overview</div>
+    <div class="group">Lending origination &amp; funding</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><path d="M3 2h10l-4 5v5l-2 2V7z"/></svg>Acquisition &amp; Application</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="10" height="12" rx="1.5"/><path d="M6 8l1.5 1.5L10.5 6"/></svg>Underwriting &amp; Decisioning</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><rect x="2" y="4" width="12" height="8" rx="1.5"/><circle cx="8" cy="8" r="1.8"/></svg>Funding</div>
+    <div class="group">Customer &amp; portfolio management</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><path d="M3 10V8a5 5 0 0110 0v2"/><rect x="2" y="9" width="3" height="4" rx="1"/><rect x="11" y="9" width="3" height="4" rx="1"/></svg>Customer Servicing</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><path d="M2 13h12M3 13V7l5-4 5 4v6M6 13V9h4v4"/></svg>Collections &amp; Recovery</div>
+    <div class="group">Business improvement</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><path d="M2 12l4-4 3 3 5-6"/><path d="M10 5h4v4"/></svg>Business Opportunities</div>
+    <div class="group">Quality &amp; intelligence</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><path d="M8 2l5 2v4c0 3-2.2 5-5 6-2.8-1-5-3-5-6V4z"/><path d="M6 8l1.5 1.5L10.5 6"/></svg>Quality Insights</div>
+    <div class="nav"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>AI Investigation</div>
+    <div class="side-foot">Lending Operations Intelligence<br>Data through 22 Nov 2026<br>All data is synthetic</div>
+  </aside>
+
+  <main class="main">
+    <!-- 1. Header -->
+    <div class="top">
+      <h1>Business Overview</h1>
+      <span class="period"><b>26 Oct – 22 Nov 2026</b> vs previous 8 weeks</span>
+      <div class="spacer"></div>
+      <span class="badge">Synthetic data</span>
+    </div>
+
+    <!-- 2. Executive brief -->
+    <div class="brief">
+      <div><div class="label">Business movement</div><p><b>Loans funded down 44%</b> (63 → 35 a week). 30+ days past due down 0.3 pts.</p></div>
+      <div><div class="label">Biggest concern</div><p><b>Approved → Funded fell 17.4 pts</b>, the largest drop in the funnel.</p></div>
+      <div><div class="label">Biggest opportunity</div><p class="pending">Available when problem detection is added.</p></div>
+    </div>
+
+    <!-- 3. KPI tiles -->
+    <div class="kpis">
+      <div class="kpi"><div class="label">Applications started</div><div class="val">296<small>a week</small></div>
+        <div class="chg"><span class="bad">▼ 8.6%</span><span class="muted">vs 324</span></div></div>
+      <div class="kpi"><div class="label">Approval rate</div><div class="val">32.6%</div>
+        <div class="chg"><span class="bad">▼ 5.3 pts</span><span class="muted">vs 37.9%</span></div></div>
+      <div class="kpi"><div class="label">Loans funded</div><div class="val">35<small>a week</small></div>
+        <div class="chg"><span class="bad">▼ 44%</span><span class="muted">vs 63</span></div>
+        <span class="inprog">+40 still in progress</span></div>
+      <div class="kpi"><div class="label">New loan funding</div><div class="val">$1.72M</div>
+        <div class="chg"><span class="bad">▼ 48%</span><span class="muted">26 Oct – 22 Nov</span></div></div>
+      <div class="kpi"><div class="label">Outstanding principal</div><div class="val">$65.1M</div>
+        <div class="chg"><span class="muted" style="margin:0">▼ 2.2% · as of 22 Nov</span></div></div>
+      <div class="kpi"><div class="label">30+ days past due</div><div class="val">2.9%</div>
+        <div class="chg"><span class="good">▼ 0.3 pts</span><span class="muted">vs 3.3%</span></div></div>
+    </div>
+
+    <!-- 4. Funnel -->
+    <div class="card">
+      <h3>Lending funnel <span>last 4 weeks · % of the previous stage</span></h3>
+      <div class="funnel">
+        <div class="stage"><div class="num">9,392</div><div class="nm">Website visits</div></div>
+        <div class="conv"><div class="arr">→</div><div class="pct">12.6%</div><div class="bad">▼ 0.8 pts</div></div>
+        <div class="stage"><div class="num">1,183</div><div class="nm">Applications started</div></div>
+        <div class="conv"><div class="arr">→</div><div class="pct">57.8%</div><div class="bad">▼ 5.9 pts</div></div>
+        <div class="stage"><div class="num">684</div><div class="nm">Applications completed</div></div>
+        <div class="conv"><div class="arr">→</div><div class="pct">32.6%</div><div class="bad">▼ 5.3 pts</div></div>
+        <div class="stage"><div class="num">223</div><div class="nm">Approved</div></div>
+        <div class="conv"><div class="arr">→</div><div class="pct">63.2%</div><div class="bad">▼ 17.4 pts</div></div>
+        <div class="stage"><div class="num">141</div><div class="nm">Funded</div></div>
+      </div>
+    </div>
+
+    <!-- 5. Two weekly trend charts -->
+    <div class="row2">
+      <div class="card"><h3>Loans funded per week</h3><svg id="c1" width="100%" height="170" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+        <div class="legend"><span><i style="background:rgba(125,132,168,.35)"></i>Previous 8 weeks</span><span><i style="background:rgba(139,92,246,.40)"></i>Last 4 weeks</span></div></div>
+      <div class="card"><h3>30+ days past due <span>% of active loans</span></h3><svg id="c2" width="100%" height="170" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+        <div class="legend"><span><i style="background:rgba(125,132,168,.35)"></i>Previous 8 weeks</span><span><i style="background:rgba(139,92,246,.40)"></i>Last 4 weeks</span></div></div>
+    </div>
+
+    <!-- 6. Performance by business area: 4 + 3 cards. The page ends here. -->
+    <div class="sec"><h2>Performance by business area</h2><span>vs previous 8 weeks</span></div>
+    <div class="areas">
+      <div class="area"><div class="hd">Acquisition</div>
+        <div class="m"><span class="n">Visits a week</span><span class="r"><span class="v">2,348</span><span class="c muted">▼ 2.9%</span></span></div>
+        <div class="m"><span class="n">Mobile drop-off</span><span class="r"><span class="v">32.0%</span><span class="c bad">▲ 15.5 pts</span></span></div>
+        <a>Open page →</a></div>
+      <div class="area"><div class="hd">Underwriting</div>
+        <div class="m"><span class="n">Decisions a week</span><span class="r"><span class="v">158</span><span class="c bad">▼ 23%</span></span></div>
+        <div class="m"><span class="n">Review turnaround</span><span class="r"><span class="v">3.4 days</span><span class="c bad">▲ 1.9 days</span></span></div>
+        <a>Open page →</a></div>
+      <div class="area"><div class="hd">Funding</div>
+        <div class="m"><span class="n">Funding success</span><span class="r"><span class="v">88.7%</span><span class="c bad">▼ 7.3 pts</span></span></div>
+        <div class="m"><span class="n">Direct-pay funding time</span><span class="r"><span class="v">9.7 days</span><span class="c bad">▲ 4.3 days</span></span></div>
+        <a>Open page →</a></div>
+      <div class="area"><div class="hd">Portfolio health</div>
+        <div class="m"><span class="n">60+ days past due</span><span class="r"><span class="v">1.1%</span><span class="c good">▼ 0.1 pts</span></span></div>
+        <div class="m"><span class="n">Charge-offs a week</span><span class="r"><span class="v">5.2</span><span class="c muted">▼ 0.1</span></span></div>
+        <a>Open page →</a></div>
+    </div>
+    <div class="areas three">
+      <div class="area"><div class="hd">Collections</div>
+        <div class="m"><span class="n">Promises kept</span><span class="r"><span class="v">52.4%</span><span class="c bad">▼ 3.5 pts</span></span></div>
+        <div class="m"><span class="n">Assistance routing time</span><span class="r"><span class="v">4.6 days</span><span class="c bad">▲ 3.3 days</span></span></div>
+        <a>Open page →</a></div>
+      <div class="area"><div class="hd">Customer servicing</div>
+        <div class="m"><span class="n">Repeat contacts</span><span class="r"><span class="v">12.9%</span><span class="c bad">▲ 2.5 pts</span></span></div>
+        <div class="m"><span class="n">Complaints per 1,000 contacts</span><span class="r"><span class="v">31.9</span><span class="c bad">▲ 7.6</span></span></div>
+        <a>Open page →</a></div>
+      <div class="area"><div class="hd">Quality</div>
+        <div class="m"><span class="n">Poor skill ratings</span><span class="r"><span class="v">8.7%</span><span class="c bad">▲ 1.9 pts</span></span></div>
+        <div class="m"><span class="n">Compliance exceptions</span><span class="r"><span class="v">10.0%</span><span class="c bad">▲ 0.1 pts</span></span></div>
+        <a>Open page →</a></div>
+    </div>
+  </main>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+  const funded = [8,47,53,61,72,89,60,43,56,74,71,56,52,75,55,72,58,75,73,51,62,59,39,29,31,42];
+  const dq = [2.64,2.81,2.73,2.72,2.71,2.75,2.82,3.0,3.1,3.06,3.09,3.37,3.12,3.3,3.23,3.48,3.38,3.55,3.4,3.08,2.9,3.08,3.05,2.89,2.79,3.05];
+  const start = new Date(2026, 4, 25);
+  const lab = i => { const d = new Date(start); d.setDate(d.getDate() + 7 * i); return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short' }); };
+  const tip = document.getElementById('tip'), NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a) => { const x = document.createElementNS(NS, n); for (const k in a) x.setAttribute(k, a[k]); return x; };
+  const txt = (s, x, y, t, a = {}) => { const e = el('text', Object.assign({ x, y, fill: '#7D84A8', 'font-size': 11.5 }, a)); e.textContent = t; s.appendChild(e); };
+  function chart(id, W, H, ticks, max, fmt) {
+    const s = document.getElementById(id), L = 36, B = 22, T = 8, n = 26, bw = (W - L) / n, ph = H - B - T;
+    s.appendChild(el('rect', { x: L + 14 * bw, y: T, width: 8 * bw, height: ph, fill: 'rgba(125,132,168,.10)' }));
+    s.appendChild(el('rect', { x: L + 22 * bw, y: T, width: 4 * bw, height: ph, fill: 'rgba(139,92,246,.16)' }));
+    ticks.forEach(v => { const y = H - B - v / max * ph; s.appendChild(el('line', { x1: L, x2: W, y1: y, y2: y, stroke: 'rgba(120,132,255,.12)' })); txt(s, L - 6, y + 4, fmt(v), { 'text-anchor': 'end' }); });
+    [0, 6, 12, 18, 24].forEach(i => txt(s, L + i * bw + bw / 2, H - 5, lab(i), { 'text-anchor': 'middle' }));
+    return { s, L, T, bw, ph, y: v => H - B - v / max * ph, x: i => L + i * bw + bw / 2 };
+  }
+  function hover(c, i, html) { const h = el('rect', { x: c.L + i * c.bw, y: c.T, width: c.bw, height: c.ph, fill: 'transparent' });
+    h.addEventListener('mousemove', e => { tip.innerHTML = html; tip.style.display = 'block'; tip.style.left = e.clientX + 12 + 'px'; tip.style.top = e.clientY - 36 + 'px'; });
+    h.addEventListener('mouseleave', () => tip.style.display = 'none'); c.s.appendChild(h); }
+  const a = chart('c1', 600, 170, [0, 25, 50, 75, 100], 100, v => v);
+  funded.forEach((v, i) => { a.s.appendChild(el('rect', { x: a.L + i * a.bw + 3, y: a.y(v), width: a.bw - 6, height: a.y(0) - a.y(v), rx: 3, fill: '#5B7CFF' })); hover(a, i, `Week of ${lab(i)}<br><b>${v}</b> loans funded`); });
+  const b = chart('c2', 600, 170, [0, 1, 2, 3, 4], 4, v => v + '%');
+  const p = dq.map((v, i) => [b.x(i), b.y(v)]);
+  b.s.appendChild(el('polyline', { points: p.map(q => q.join(',')).join(' '), fill: 'none', stroke: '#5B7CFF', 'stroke-width': 2 }));
+  b.s.appendChild(el('circle', { cx: p[25][0], cy: p[25][1], r: 4, fill: '#5B7CFF', stroke: '#0E1224', 'stroke-width': 2 }));
+  dq.forEach((v, i) => hover(b, i, `Week of ${lab(i)}<br><b>${v.toFixed(1)}%</b> of active loans 30+ days late`));
+</script>
+</body>
+</html>

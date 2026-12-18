@@ -1,0 +1,12 @@
+﻿Campaign_ID,Campaign Name,Source,Start Date,End Date,Landing Page
+CAM-01,Prescreen Mail - Wave 1,Prescreened direct mail,2026-05-25,2026-07-05,/prescreen-offer
+CAM-02,Prescreen Mail - Wave 2,Prescreened direct mail,2026-06-22,2026-08-02,/prescreen-offer
+CAM-03,Prescreen Mail - Wave 3,Prescreened direct mail,2026-07-20,2026-08-30,/prescreen-offer
+CAM-04,Prescreen Mail - Wave 4,Prescreened direct mail,2026-08-17,2026-09-27,/prescreen-offer
+CAM-05,Prescreen Mail - Wave 5,Prescreened direct mail,2026-09-14,2026-10-25,/prescreen-offer
+CAM-06,Prescreen Mail - Wave 6,Prescreened direct mail,2026-10-12,2026-11-22,/prescreen-offer
+CAM-07,Prescreen Mail - Wave 7,Prescreened direct mail,2026-11-09,2026-11-22,/prescreen-offer
+CAM-08,Returning Customer Email - Summer,Email,2026-06-08,2026-08-23,/welcome-back
+CAM-09,Returning Customer Email - Fall,Email,2026-08-31,2026-11-22,/welcome-back
+CAM-10,Search & Social Ads,Digital ads,2026-05-25,2026-11-22,/personal-loans
+CAM-11,Partner Referral - Loan Marketplace,Partner referral,2026-05-25,2026-11-22,/partner-offer
